@@ -2,7 +2,7 @@
 
 # Hotel Pricing Human Algorithm Study
 
-**A dissertation-style decision study comparing human hotel-pricing judgement with forecasting models.**
+**Thesis study by Giagkos Kapetanakis comparing human hotel-pricing judgement with forecasting models.**
 
 <p>
   <img alt="Python 3.12" src="https://img.shields.io/badge/Python-3.12-3776AB?style=for-the-badge&logo=python&logoColor=white">
@@ -12,12 +12,13 @@
 </p>
 
 <p>
-  This repository studies a practical hotel-pricing problem: when 2026 peak-season rates need to be estimated, how do controlled human decisions compare with algorithmic forecasts?
+  This repository presents my thesis study on a practical hotel-pricing problem: when 2026 peak-season rates need to be estimated, how do controlled human decisions compare with algorithmic forecasts?
 </p>
 
 <p>
   <a href="code/hotel_pricing_decision_study.ipynb"><strong>Main notebook</strong></a> ·
   <a href="code/dissertation_results_package"><strong>Results package</strong></a> ·
+  <a href="https://htmlpreview.github.io/?https://github.com/giagos/hotel-pricing-human-algorithm-study/blob/main/code/dissertation_results_package/github_showcase/interactive_performance_explorer.html"><strong>Interactive explorer</strong></a> ·
   <a href="code/dissertation_results_package/figures"><strong>Figures</strong></a> ·
   <a href="code/dissertation_results_package/tables"><strong>Tables</strong></a>
 </p>
@@ -25,12 +26,12 @@
 </div>
 
 <p align="center">
-  <img src="code/dissertation_results_package/figures/FIGURE_05_FINAL_MAE_RANKING.png" alt="Final MAE ranking of models and human groups" width="820">
+  <img src="code/dissertation_results_package/github_showcase/README_THESIS_HERO.svg" alt="Hotel Pricing Human Algorithm Thesis Study by Giagkos Kapetanakis" width="920">
 </p>
 
 ## Overview
 
-The project uses an anonymized augmented resort-hotel pricing and booking dataset to evaluate whether richer demand context improves pricing decisions. It compares:
+This thesis project uses an anonymized augmented resort-hotel pricing and booking dataset to evaluate whether richer demand context improves pricing decisions. It compares:
 
 - Human decision-study responses from 61 evaluated participants split into Group A and Group B.
 - A naive same-week prior-year price benchmark.
@@ -38,6 +39,27 @@ The project uses an anonymized augmented resort-hotel pricing and booking datase
 - A booking-informed random-forest uplift model using previous-year booking and demand signals.
 
 The central finding is clear: the booking-informed machine-learning model achieves the lowest error, while the better-informed human group remains competitive and outperforms the main classical SARIMAX benchmark.
+
+## GitHub Showcase
+
+<p align="center">
+  <a href="https://htmlpreview.github.io/?https://github.com/giagos/hotel-pricing-human-algorithm-study/blob/main/code/dissertation_results_package/github_showcase/interactive_performance_explorer.html">
+    <img src="code/dissertation_results_package/github_showcase/README_WEEKLY_FORECAST_STRIP.svg" alt="Six-week peak-season forecast comparison" width="900">
+  </a>
+</p>
+
+The front-page visuals are generated from the result tables, so they can be rebuilt when the analysis changes. GitHub READMEs do not run JavaScript charts inline, so the repository includes both README-safe SVG previews and a standalone interactive explorer:
+
+| Asset | What it shows |
+|---|---|
+| [README thesis hero](code/dissertation_results_package/github_showcase/README_THESIS_HERO.svg) | Branded thesis-study overview with author name, weekly forecast story, and headline metrics. |
+| [Weekly forecast strip](code/dissertation_results_package/github_showcase/README_WEEKLY_FORECAST_STRIP.svg) | Static GitHub-safe forecast comparison across the six 2026 target weeks. |
+| [Performance story graphic](code/dissertation_results_package/github_showcase/README_PERFORMANCE_STORY.svg) | Custom ranking visual showing MAE and approximate revenue implications. |
+| [Interactive performance explorer](https://htmlpreview.github.io/?https://github.com/giagos/hotel-pricing-human-algorithm-study/blob/main/code/dissertation_results_package/github_showcase/interactive_performance_explorer.html) | Standalone HTML explorer with toggleable forecast lines, hover tooltips, and MAE ranking bars. The source file is in [github_showcase](code/dissertation_results_package/github_showcase). |
+
+<p align="center">
+  <img src="code/dissertation_results_package/github_showcase/README_PERFORMANCE_STORY.svg" alt="Final forecasting performance story" width="900">
+</p>
 
 ## At A Glance
 
@@ -143,6 +165,13 @@ python scripts/generate_dissertation_results_package.py
 ```
 
 That script rebuilds the tables and figures under [code/dissertation_results_package](code/dissertation_results_package).
+
+To rebuild the GitHub showcase assets used on this README front page:
+
+```powershell
+cd code
+python scripts/generate_github_showcase_assets.py
+```
 
 ## Academic Notes
 

@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
+  <title id="title">Hotel Pricing Human Algorithm Study thesis showcase</title>
+  <desc id="desc">A GitHub README hero graphic for the thesis study by Giagkos Kapetanakis showing model and human pricing performance.</desc>
+  <defs>
+    <linearGradient id="heroGradient" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#103f5f"/>
+      <stop offset="0.46" stop-color="#165a63"/>
+      <stop offset="1" stop-color="#35245f"/>
+    </linearGradient>
+    <linearGradient id="accentGradient" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2dd4bf"/>
+      <stop offset="0.55" stop-color="#f59e0b"/>
+      <stop offset="1" stop-color="#fb7185"/>
+    </linearGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#0f172a" flood-opacity="0.18"/>
+    </filter>
+    <style>
+      .eyebrow { font: 700 18px Arial, sans-serif; letter-spacing: 3px; fill: #99f6e4; text-transform: uppercase; }
+      .title { font: 800 49px Arial, sans-serif; fill: #ffffff; }
+      .subtitle { font: 500 24px Arial, sans-serif; fill: #dbeafe; }
+      .byline { font: 700 24px Arial, sans-serif; fill: #ffffff; }
+      .small { font: 500 17px Arial, sans-serif; fill: #cbd5e1; }
+      .panel-title { font: 800 24px Arial, sans-serif; fill: #0f172a; }
+      .panel-subtitle { font: 500 15px Arial, sans-serif; fill: #475569; }
+      .card-title { font: 800 15px Arial, sans-serif; letter-spacing: 1px; fill: #64748b; text-transform: uppercase; }
+      .card-value { font: 800 37px Arial, sans-serif; }
+      .card-detail { font: 500 16px Arial, sans-serif; fill: #475569; }
+      .axis-label { font: 700 13px Arial, sans-serif; fill: #475569; }
+      .legend-text { font: 700 13px Arial, sans-serif; fill: #334155; }
+    </style>
+  </defs>
+  <rect width="1200" height="680" fill="#eef5f7"/>
+  <rect x="34" y="34" width="1132" height="612" rx="32" fill="url(#heroGradient)"/>
+  <path d="M34,502 C220,452 304,576 474,522 C646,468 705,363 878,414 C1039,462 1109,356 1166,330 L1166,646 L34,646 Z" fill="#ffffff" opacity="0.08"/>
+  <rect x="82" y="87" width="276" height="6" rx="3" fill="url(#accentGradient)"/>
+  <text x="82" y="130" class="eyebrow">Thesis Study</text>
+  <text x="82" y="190" class="title">Hotel Pricing</text>
+  <text x="82" y="248" class="title">Human Algorithm</text>
+  <text x="82" y="306" class="title">Thesis Study</text>
+  <text x="82" y="354" class="subtitle">Human judgement versus forecasting models</text>
+  <text x="82" y="404" class="byline">By Giagkos Kapetanakis</text>
+  <text x="82" y="443" class="small">Peak-season 2026 price forecasting for an</text>
+  <text x="82" y="469" class="small">anonymized resort-hotel dataset.</text>
+
+  <g filter="url(#softShadow)">
+    <rect x="638" y="94" width="496" height="398" rx="28" fill="#ffffff" opacity="0.98"/>
+    <text x="682" y="144" class="panel-title">Weekly price forecast story</text>
+    <text x="682" y="169" class="panel-subtitle">Target, model forecasts, and human group means.</text>
+    <line x1="682" y1="176" x2="1074" y2="176" stroke="#dbe4f0" stroke-width="1"/><line x1="682" y1="223" x2="1074" y2="223" stroke="#dbe4f0" stroke-width="1"/><line x1="682" y1="270" x2="1074" y2="270" stroke="#dbe4f0" stroke-width="1"/><line x1="682" y1="317" x2="1074" y2="317" stroke="#dbe4f0" stroke-width="1"/><line x1="682" y1="364" x2="1074" y2="364" stroke="#dbe4f0" stroke-width="1"/>
+    <polyline points="682.0,225.8 760.4,229.8 838.8,234.9 917.2,232.0 995.6,232.0 1074.0,232.1" fill="none" stroke="#111827" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 8"/><circle cx="682.0" cy="225.8" r="5.5" fill="#ffffff" stroke="#111827" stroke-width="3"/><circle cx="760.4" cy="229.8" r="5.5" fill="#ffffff" stroke="#111827" stroke-width="3"/><circle cx="838.8" cy="234.9" r="5.5" fill="#ffffff" stroke="#111827" stroke-width="3"/><circle cx="917.2" cy="232.0" r="5.5" fill="#ffffff" stroke="#111827" stroke-width="3"/><circle cx="995.6" cy="232.0" r="5.5" fill="#ffffff" stroke="#111827" stroke-width="3"/><circle cx="1074.0" cy="232.1" r="5.5" fill="#ffffff" stroke="#111827" stroke-width="3"/><polyline points="682.0,256.9 760.4,257.9 838.8,261.1 917.2,250.9 995.6,262.1 1074.0,255.4" fill="none" stroke="#00856f" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round"/><circle cx="682.0" cy="256.9" r="5.5" fill="#ffffff" stroke="#00856f" stroke-width="3"/><circle cx="760.4" cy="257.9" r="5.5" fill="#ffffff" stroke="#00856f" stroke-width="3"/><circle cx="838.8" cy="261.1" r="5.5" fill="#ffffff" stroke="#00856f" stroke-width="3"/><circle cx="917.2" cy="250.9" r="5.5" fill="#ffffff" stroke="#00856f" stroke-width="3"/><circle cx="995.6" cy="262.1" r="5.5" fill="#ffffff" stroke="#00856f" stroke-width="3"/><circle cx="1074.0" cy="255.4" r="5.5" fill="#ffffff" stroke="#00856f" stroke-width="3"/><polyline points="682.0,186.4 760.4,192.2 838.8,207.8 917.2,201.3 995.6,212.0 1074.0,200.5" fill="none" stroke="#7c3aed" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round"/><circle cx="682.0" cy="186.4" r="5.5" fill="#ffffff" stroke="#7c3aed" stroke-width="3"/><circle cx="760.4" cy="192.2" r="5.5" fill="#ffffff" stroke="#7c3aed" stroke-width="3"/><circle cx="838.8" cy="207.8" r="5.5" fill="#ffffff" stroke="#7c3aed" stroke-width="3"/><circle cx="917.2" cy="201.3" r="5.5" fill="#ffffff" stroke="#7c3aed" stroke-width="3"/><circle cx="995.6" cy="212.0" r="5.5" fill="#ffffff" stroke="#7c3aed" stroke-width="3"/><circle cx="1074.0" cy="200.5" r="5.5" fill="#ffffff" stroke="#7c3aed" stroke-width="3"/><polyline points="682.0,272.1 760.4,252.3 838.8,281.4 917.2,286.2 995.6,276.4 1074.0,270.7" fill="none" stroke="#2563eb" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round"/><circle cx="682.0" cy="272.1" r="5.5" fill="#ffffff" stroke="#2563eb" stroke-width="3"/><circle cx="760.4" cy="252.3" r="5.5" fill="#ffffff" stroke="#2563eb" stroke-width="3"/><circle cx="838.8" cy="281.4" r="5.5" fill="#ffffff" stroke="#2563eb" stroke-width="3"/><circle cx="917.2" cy="286.2" r="5.5" fill="#ffffff" stroke="#2563eb" stroke-width="3"/><circle cx="995.6" cy="276.4" r="5.5" fill="#ffffff" stroke="#2563eb" stroke-width="3"/><circle cx="1074.0" cy="270.7" r="5.5" fill="#ffffff" stroke="#2563eb" stroke-width="3"/><polyline points="682.0,322.8 760.4,324.7 838.8,327.2 917.2,319.7 995.6,327.9 1074.0,320.3" fill="none" stroke="#ef4444" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round"/><circle cx="682.0" cy="322.8" r="5.5" fill="#ffffff" stroke="#ef4444" stroke-width="3"/><circle cx="760.4" cy="324.7" r="5.5" fill="#ffffff" stroke="#ef4444" stroke-width="3"/><circle cx="838.8" cy="327.2" r="5.5" fill="#ffffff" stroke="#ef4444" stroke-width="3"/><circle cx="917.2" cy="319.7" r="5.5" fill="#ffffff" stroke="#ef4444" stroke-width="3"/><circle cx="995.6" cy="327.9" r="5.5" fill="#ffffff" stroke="#ef4444" stroke-width="3"/><circle cx="1074.0" cy="320.3" r="5.5" fill="#ffffff" stroke="#ef4444" stroke-width="3"/>
+    <text x="682.0" y="394" class="axis-label" text-anchor="middle">w7</text><text x="760.4" y="394" class="axis-label" text-anchor="middle">w8</text><text x="838.8" y="394" class="axis-label" text-anchor="middle">w9</text><text x="917.2" y="394" class="axis-label" text-anchor="middle">w10</text><text x="995.6" y="394" class="axis-label" text-anchor="middle">w11</text><text x="1074.0" y="394" class="axis-label" text-anchor="middle">w12</text>
+    <line x1="658" y1="432" x2="690" y2="432" stroke="#111827" stroke-width="4" stroke-linecap="round" stroke-dasharray="9 8"/><text x="698" y="437" class="legend-text">Target</text><line x1="758" y1="432" x2="790" y2="432" stroke="#00856f" stroke-width="4" stroke-linecap="round" /><text x="798" y="437" class="legend-text">ML</text><line x1="830" y1="432" x2="862" y2="432" stroke="#7c3aed" stroke-width="4" stroke-linecap="round" /><text x="870" y="437" class="legend-text">Group B</text><line x1="658" y1="462" x2="690" y2="462" stroke="#2563eb" stroke-width="4" stroke-linecap="round" /><text x="698" y="467" class="legend-text">SARIMAX</text><line x1="805" y1="462" x2="837" y2="462" stroke="#ef4444" stroke-width="4" stroke-linecap="round" /><text x="845" y="467" class="legend-text">Naive</text>
+  </g>
+
+  
+    <g filter="url(#softShadow)">
+      <rect x="82" y="516" width="235" height="100" rx="22" fill="#ffffff" opacity="0.96"/>
+      <rect x="82" y="516" width="7" height="100" rx="3.5" fill="#00856f"/>
+      <text x="108" y="547" class="card-title">Best model MAE</text>
+      <text x="108" y="586" class="card-value" fill="#00856f">9.23</text>
+      <text x="108" y="607" class="card-detail">Booking-informed ML</text>
+    </g>
+    
+  
+    <g filter="url(#softShadow)">
+      <rect x="339" y="516" width="235" height="100" rx="22" fill="#ffffff" opacity="0.96"/>
+      <rect x="339" y="516" width="7" height="100" rx="3.5" fill="#7c3aed"/>
+      <text x="365" y="547" class="card-title">Best human MAE</text>
+      <text x="365" y="586" class="card-value" fill="#7c3aed">12.37</text>
+      <text x="365" y="607" class="card-detail">Group B benchmark</text>
+    </g>
+    
+  
+    <g filter="url(#softShadow)">
+      <rect x="596" y="516" width="235" height="100" rx="22" fill="#ffffff" opacity="0.96"/>
+      <rect x="596" y="516" width="7" height="100" rx="3.5" fill="#2563eb"/>
+      <text x="622" y="547" class="card-title">Classical MAE</text>
+      <text x="622" y="586" class="card-value" fill="#2563eb">14.77</text>
+      <text x="622" y="607" class="card-detail">Calibrated SARIMAX</text>
+    </g>
+    
+  
+    <g filter="url(#softShadow)">
+      <rect x="853" y="516" width="235" height="100" rx="22" fill="#ffffff" opacity="0.96"/>
+      <rect x="853" y="516" width="7" height="100" rx="3.5" fill="#f59e0b"/>
+      <text x="879" y="547" class="card-title">Participants</text>
+      <text x="879" y="586" class="card-value" fill="#f59e0b">61</text>
+      <text x="879" y="607" class="card-detail">Evaluated responses</text>
+    </g>
+    
+</svg>

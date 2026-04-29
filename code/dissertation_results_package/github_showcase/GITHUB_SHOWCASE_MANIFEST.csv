@@ -1,0 +1,5 @@
+asset,type,purpose
+README_THESIS_HERO.svg,static SVG,Front-page thesis hero graphic
+README_PERFORMANCE_STORY.svg,static SVG,Custom MAE ranking and impact summary
+README_WEEKLY_FORECAST_STRIP.svg,static SVG,Weekly target versus forecast comparison
+interactive_performance_explorer.html,interactive HTML,Standalone forecast and ranking explorer

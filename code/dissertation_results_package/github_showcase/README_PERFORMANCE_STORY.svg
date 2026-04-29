@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650" role="img" aria-labelledby="title desc">
+  <title id="title">Final model and human MAE ranking</title>
+  <desc id="desc">A custom README figure showing lower forecast error for the booking-informed machine-learning model.</desc>
+  <defs>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#0f172a" flood-opacity="0.14"/>
+    </filter>
+    <style>
+      .title { font: 800 44px Arial, sans-serif; fill: #102a43; }
+      .subtitle { font: 500 20px Arial, sans-serif; fill: #486581; }
+      .method { font: 700 17px Arial, sans-serif; fill: #243b53; }
+      .value { font: 800 18px Arial, sans-serif; fill: #102a43; }
+      .rank { font: 800 16px Arial, sans-serif; fill: #627d98; }
+      .pill-title { font: 800 15px Arial, sans-serif; letter-spacing: 1px; fill: #627d98; text-transform: uppercase; }
+      .pill-value { font: 800 31px Arial, sans-serif; fill: #102a43; }
+      .pill-note { font: 500 15px Arial, sans-serif; fill: #486581; }
+    </style>
+  </defs>
+  <rect width="1200" height="650" fill="#f7fbfc"/>
+  <text x="70" y="78" class="title">Forecasting performance, ranked by MAE</text>
+  <text x="70" y="112" class="subtitle">Lower values indicate more accurate 2026 peak-season weekly price estimates.</text>
+  <g filter="url(#softShadow)">
+    <rect x="62" y="538" width="320" height="70" rx="20" fill="#ffffff"/>
+    <text x="88" y="566" class="pill-title">ML revenue gap</text>
+    <text x="88" y="596" class="pill-value">EUR -46,475</text>
+  </g>
+  <g filter="url(#softShadow)">
+    <rect x="408" y="538" width="320" height="70" rx="20" fill="#ffffff"/>
+    <text x="434" y="566" class="pill-title">Group B revenue gap</text>
+    <text x="434" y="596" class="pill-value">EUR 54,860</text>
+  </g>
+  <g filter="url(#softShadow)">
+    <rect x="754" y="538" width="374" height="70" rx="20" fill="#ffffff"/>
+    <text x="780" y="566" class="pill-title">Finding</text>
+    <text x="780" y="596" class="pill-note">Booking signals improve the forecast most.</text>
+  </g>
+  
+  <g>
+    <text x="392" y="178" text-anchor="end" class="method">Booking-informed ML uplift model</text>
+    <rect x="450" y="150" width="620" height="36" rx="18" fill="#e2e8f0"/>
+    <rect x="450" y="150" width="148.5" height="36" rx="18" fill="#00856f"/>
+    <text x="614.5" y="175" class="value">9.23</text>
+    <text x="428" y="175" text-anchor="end" class="rank">#1</text>
+  </g>
+  <g>
+    <text x="392" y="260" text-anchor="end" class="method">Group B human mean participant</text>
+    <rect x="450" y="232" width="620" height="36" rx="18" fill="#e2e8f0"/>
+    <rect x="450" y="232" width="199.0" height="36" rx="18" fill="#7c3aed"/>
+    <text x="665.0" y="257" class="value">12.37</text>
+    <text x="428" y="257" text-anchor="end" class="rank">#2</text>
+  </g>
+  <g>
+    <text x="392" y="342" text-anchor="end" class="method">Calibrated strict daily SARIMAX model</text>
+    <rect x="450" y="314" width="620" height="36" rx="18" fill="#e2e8f0"/>
+    <rect x="450" y="314" width="237.6" height="36" rx="18" fill="#2563eb"/>
+    <text x="703.6" y="339" class="value">14.77</text>
+    <text x="428" y="339" text-anchor="end" class="rank">#3</text>
+  </g>
+  <g>
+    <text x="392" y="424" text-anchor="end" class="method">Naive benchmark</text>
+    <rect x="450" y="396" width="620" height="36" rx="18" fill="#e2e8f0"/>
+    <rect x="450" y="396" width="523.3" height="36" rx="18" fill="#ef4444"/>
+    <text x="989.3" y="421" class="value">32.53</text>
+    <text x="428" y="421" text-anchor="end" class="rank">#4</text>
+  </g>
+  <g>
+    <text x="392" y="506" text-anchor="end" class="method">Group A human mean participant</text>
+    <rect x="450" y="478" width="620" height="36" rx="18" fill="#e2e8f0"/>
+    <rect x="450" y="478" width="620.0" height="36" rx="18" fill="#f59e0b"/>
+    <text x="1086.0" y="503" class="value">38.54</text>
+    <text x="428" y="503" text-anchor="end" class="rank">#5</text>
+  </g>
+</svg>

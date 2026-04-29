@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hotel Pricing Thesis Interactive Explorer</title>
+  <style>
+    :root {
+      --ink: #102a43;
+      --muted: #486581;
+      --line: #d9e2ec;
+      --page: #f7fbfc;
+      --card: #ffffff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: var(--ink);
+      background: var(--page);
+    }
+    header {
+      padding: 42px min(6vw, 72px) 28px;
+      color: #fff;
+      background: linear-gradient(135deg, #103f5f, #165a63 48%, #35245f);
+    }
+    header p { max-width: 920px; color: #dbeafe; font-size: 18px; line-height: 1.5; }
+    h1 { margin: 0; font-size: clamp(34px, 5vw, 62px); line-height: 1.02; }
+    h2 { margin: 0 0 18px; font-size: 28px; }
+    main { padding: 28px min(6vw, 72px) 56px; display: grid; gap: 24px; }
+    .grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+    .card, .panel {
+      background: var(--card);
+      border: 1px solid #e6edf3;
+      border-radius: 18px;
+      box-shadow: 0 18px 40px rgba(16, 42, 67, 0.08);
+    }
+    .card { padding: 20px; }
+    .label { color: var(--muted); font-size: 12px; font-weight: 800; letter-spacing: 1.1px; text-transform: uppercase; }
+    .value { display: block; margin-top: 8px; font-size: 34px; font-weight: 800; }
+    .note { color: var(--muted); margin-top: 4px; font-size: 14px; }
+    .panel { padding: 22px; }
+    .controls { display: flex; flex-wrap: wrap; gap: 10px; margin: 8px 0 20px; }
+    button, label.toggle {
+      border: 1px solid var(--line);
+      background: #fff;
+      border-radius: 999px;
+      padding: 9px 13px;
+      font-weight: 800;
+      color: var(--ink);
+      cursor: pointer;
+    }
+    label.toggle { display: inline-flex; align-items: center; gap: 8px; }
+    input { accent-color: #00856f; }
+    svg { width: 100%; height: auto; overflow: visible; }
+    .tooltip {
+      position: fixed;
+      display: none;
+      pointer-events: none;
+      background: #102a43;
+      color: #fff;
+      padding: 9px 11px;
+      border-radius: 10px;
+      font-size: 13px;
+      box-shadow: 0 12px 28px rgba(16, 42, 67, 0.22);
+      z-index: 20;
+    }
+    .footer-note { color: var(--muted); line-height: 1.45; }
+    @media (max-width: 840px) {
+      .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 520px) {
+      .grid { grid-template-columns: 1fr; }
+      header, main { padding-left: 18px; padding-right: 18px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="label" style="color:#99f6e4">Thesis study by Giagkos Kapetanakis</div>
+    <h1>Hotel Pricing Human Algorithm Study</h1>
+    <p>Explore how human pricing decisions compare with a naive baseline, calibrated SARIMAX, and a booking-informed machine-learning uplift model across six held-out 2026 peak-season target weeks.</p>
+  </header>
+  <main>
+    <section class="grid" id="summaryCards"></section>
+
+    <section class="panel">
+      <h2>Weekly Forecast Explorer</h2>
+      <div class="controls" id="seriesControls"></div>
+      <svg id="lineChart" viewBox="0 0 1040 470" role="img" aria-label="Interactive weekly forecast line chart"></svg>
+    </section>
+
+    <section class="panel">
+      <h2>Final Ranking</h2>
+      <svg id="rankingChart" viewBox="0 0 1040 430" role="img" aria-label="Interactive MAE ranking chart"></svg>
+    </section>
+
+    <p class="footer-note">This standalone explorer uses only local HTML, CSS, SVG, and JavaScript. GitHub README pages cannot run JavaScript inline, so this file is designed to be opened directly in a browser or published through GitHub Pages.</p>
+  </main>
+  <div class="tooltip" id="tooltip"></div>
+  <script>
+    const weeklyData = [
+  {
+    "week": "w7",
+    "target": 398.53,
+    "ml": 387.61,
+    "groupB": 412.3527,
+    "sarimax": 382.27,
+    "naive": 364.48,
+    "groupA": 352.5587
+  },
+  {
+    "week": "w8",
+    "target": 397.12,
+    "ml": 387.26,
+    "groupB": 410.302,
+    "sarimax": 389.23,
+    "naive": 363.81,
+    "groupA": 358.8158
+  },
+  {
+    "week": "w9",
+    "target": 395.33,
+    "ml": 386.14,
+    "groupB": 404.8347,
+    "sarimax": 379.01,
+    "naive": 362.93,
+    "groupA": 358.2181
+  },
+  {
+    "week": "w10",
+    "target": 396.35,
+    "ml": 389.69,
+    "groupB": 407.119,
+    "sarimax": 377.32,
+    "naive": 365.56,
+    "groupA": 358.3819
+  },
+  {
+    "week": "w11",
+    "target": 396.35,
+    "ml": 385.79,
+    "groupB": 403.3603,
+    "sarimax": 380.77,
+    "naive": 362.67,
+    "groupA": 358.91
+  },
+  {
+    "week": "w12",
+    "target": 396.3,
+    "ml": 388.11,
+    "groupB": 407.3837,
+    "sarimax": 382.77,
+    "naive": 365.34,
+    "groupA": 367.9065
+  }
+];
+    const rankingData = [
+  {
+    "rank": 1,
+    "method": "Booking-informed ML uplift model",
+    "category": "model",
+    "mae": 9.23,
+    "bias": -9.23,
+    "color": "#00856f"
+  },
+  {
+    "rank": 2,
+    "method": "Group B human mean participant",
+    "category": "human",
+    "mae": 12.3703,
+    "bias": 10.8954,
+    "color": "#7c3aed"
+  },
+  {
+    "rank": 3,
+    "method": "Calibrated strict daily SARIMAX model",
+    "category": "model",
+    "mae": 14.7683,
+    "bias": -14.7683,
+    "color": "#2563eb"
+  },
+  {
+    "rank": 4,
+    "method": "Naive benchmark",
+    "category": "model",
+    "mae": 32.5317,
+    "bias": -32.5317,
+    "color": "#ef4444"
+  },
+  {
+    "rank": 5,
+    "method": "Group A human mean participant",
+    "category": "human",
+    "mae": 38.5408,
+    "bias": -37.5315,
+    "color": "#f59e0b"
+  }
+];
+    const seriesConfig = [
+  {
+    "key": "target",
+    "label": "Target price",
+    "color": "#111827",
+    "defaultOn": true
+  },
+  {
+    "key": "ml",
+    "label": "Booking-informed ML",
+    "color": "#00856f",
+    "defaultOn": true
+  },
+  {
+    "key": "groupB",
+    "label": "Group B human",
+    "color": "#7c3aed",
+    "defaultOn": true
+  },
+  {
+    "key": "sarimax",
+    "label": "Calibrated SARIMAX",
+    "color": "#2563eb",
+    "defaultOn": true
+  },
+  {
+    "key": "naive",
+    "label": "Naive benchmark",
+    "color": "#ef4444",
+    "defaultOn": false
+  },
+  {
+    "key": "groupA",
+    "label": "Group A human",
+    "color": "#f59e0b",
+    "defaultOn": false
+  }
+];
+
+    const summaryCards = document.querySelector('#summaryCards');
+    const topModel = rankingData.find(row => row.method === 'Booking-informed ML uplift model');
+    const groupB = rankingData.find(row => row.method === 'Group B human mean participant');
+    const sarimax = rankingData.find(row => row.method === 'Calibrated strict daily SARIMAX model');
+    const naive = rankingData.find(row => row.method === 'Naive benchmark');
+    const cards = [
+      ['Best model MAE', topModel.mae.toFixed(2), 'Booking-informed ML'],
+      ['Best human MAE', groupB.mae.toFixed(2), 'Group B benchmark'],
+      ['Classical MAE', sarimax.mae.toFixed(2), 'Calibrated SARIMAX'],
+      ['Naive baseline MAE', naive.mae.toFixed(2), 'Prior-year carry-forward']
+    ];
+    summaryCards.innerHTML = cards.map(card => `<article class="card"><span class="label">${card[0]}</span><span class="value">${card[1]}</span><div class="note">${card[2]}</div></article>`).join('');
+
+    const controls = document.querySelector('#seriesControls');
+    controls.innerHTML = seriesConfig.map(item => `<label class="toggle"><input type="checkbox" value="${item.key}" ${item.defaultOn ? 'checked' : ''}> ${item.label}</label>`).join('');
+    controls.addEventListener('change', drawLineChart);
+
+    const tooltip = document.querySelector('#tooltip');
+    function showTip(event, text) {
+      tooltip.textContent = text;
+      tooltip.style.left = `${event.clientX + 14}px`;
+      tooltip.style.top = `${event.clientY + 14}px`;
+      tooltip.style.display = 'block';
+    }
+    function hideTip() { tooltip.style.display = 'none'; }
+    function svgEl(name, attrs = {}) {
+      const el = document.createElementNS('http://www.w3.org/2000/svg', name);
+      Object.entries(attrs).forEach(([key, value]) => el.setAttribute(key, value));
+      return el;
+    }
+    function addText(svg, x, y, text, attrs = {}) {
+      const el = svgEl('text', { x, y, ...attrs });
+      el.textContent = text;
+      svg.appendChild(el);
+      return el;
+    }
+    function drawLineChart() {
+      const svg = document.querySelector('#lineChart');
+      svg.innerHTML = '';
+      const selected = [...controls.querySelectorAll('input:checked')].map(input => input.value);
+      const activeSeries = seriesConfig.filter(item => selected.includes(item.key));
+      const x0 = 82, y0 = 38, w = 860, h = 310, minY = 350, maxY = 416;
+      for (let i = 0; i <= 4; i++) {
+        const y = y0 + (h / 4) * i;
+        svg.appendChild(svgEl('line', { x1: x0, y1: y, x2: x0 + w, y2: y, stroke: '#d9e2ec', 'stroke-width': 1 }));
+        addText(svg, 34, y + 5, String(Math.round(maxY - ((maxY - minY) / 4) * i)), { fill: '#486581', 'font-size': 13, 'font-weight': 700 });
+      }
+      weeklyData.forEach((row, index) => {
+        const x = x0 + (w / (weeklyData.length - 1)) * index;
+        addText(svg, x, y0 + h + 36, row.week, { fill: '#486581', 'font-size': 14, 'font-weight': 800, 'text-anchor': 'middle' });
+      });
+      activeSeries.forEach(series => {
+        const points = weeklyData.map((row, index) => {
+          const x = x0 + (w / (weeklyData.length - 1)) * index;
+          const y = y0 + h - ((row[series.key] - minY) / (maxY - minY) * h);
+          return [x, y, row[series.key], row.week];
+        });
+        const path = svgEl('polyline', {
+          points: points.map(point => `${point[0]},${point[1]}`).join(' '),
+          fill: 'none', stroke: series.color, 'stroke-width': 4, 'stroke-linecap': 'round', 'stroke-linejoin': 'round',
+          'stroke-dasharray': series.key === 'target' ? '10 8' : ''
+        });
+        svg.appendChild(path);
+        points.forEach(point => {
+          const circle = svgEl('circle', { cx: point[0], cy: point[1], r: 7, fill: '#fff', stroke: series.color, 'stroke-width': 3 });
+          circle.addEventListener('mousemove', event => showTip(event, `${series.label} ${point[3]}: EUR ${point[2].toFixed(2)}`));
+          circle.addEventListener('mouseleave', hideTip);
+          svg.appendChild(circle);
+        });
+      });
+      activeSeries.forEach((series, index) => {
+        const x = 84 + (index % 3) * 275;
+        const y = 415 + Math.floor(index / 3) * 28;
+        svg.appendChild(svgEl('line', { x1: x, y1: y, x2: x + 34, y2: y, stroke: series.color, 'stroke-width': 5, 'stroke-linecap': 'round' }));
+        addText(svg, x + 44, y + 5, series.label, { fill: '#334155', 'font-size': 14, 'font-weight': 800 });
+      });
+    }
+    function drawRankingChart() {
+      const svg = document.querySelector('#rankingChart');
+      svg.innerHTML = '';
+      const x0 = 360, y0 = 46, maxW = 580;
+      const maxMAE = Math.max(...rankingData.map(row => row.mae));
+      rankingData.forEach((row, index) => {
+        const y = y0 + index * 70;
+        const barW = (row.mae / maxMAE) * maxW;
+        addText(svg, x0 - 22, y + 28, `#${row.rank}`, { fill: '#627d98', 'font-size': 15, 'font-weight': 800, 'text-anchor': 'end' });
+        addText(svg, x0 - 58, y + 28, row.method, { fill: '#243b53', 'font-size': 15, 'font-weight': 800, 'text-anchor': 'end' });
+        svg.appendChild(svgEl('rect', { x: x0, y, width: maxW, height: 34, rx: 17, fill: '#e2e8f0' }));
+        const bar = svgEl('rect', { x: x0, y, width: barW, height: 34, rx: 17, fill: row.color });
+        bar.addEventListener('mousemove', event => showTip(event, `${row.method}: MAE ${row.mae.toFixed(2)}, bias ${row.bias.toFixed(2)}`));
+        bar.addEventListener('mouseleave', hideTip);
+        svg.appendChild(bar);
+        addText(svg, x0 + barW + 14, y + 24, row.mae.toFixed(2), { fill: '#102a43', 'font-size': 16, 'font-weight': 800 });
+      });
+    }
+    drawLineChart();
+    drawRankingChart();
+  </script>
+</body>
+</html>
