@@ -1,0 +1,6 @@
+Method/group,Mean signed price error,Total target-period room-nights,Approximate revenue difference,Direction: underpricing or overpricing,Caution note
+Naive,-32.5317,5035,-163798.3,underpricing,Approximate only: uses 2025 same-week occupied room-nights as expected target-period room-night proxy.
+SARIMAX calibrated,-14.7683,5035,-74356.52,underpricing,Approximate only: uses 2025 same-week occupied room-nights as expected target-period room-night proxy.
+ML,-9.23,5035,-46475.11,underpricing,Approximate only: uses 2025 same-week occupied room-nights as expected target-period room-night proxy.
+Group A,-37.5315,5035,-188971.152,underpricing,Approximate only: uses 2025 same-week occupied room-nights as expected target-period room-night proxy.
+Group B,10.8954,5035,54860.3509,overpricing,Approximate only: uses 2025 same-week occupied room-nights as expected target-period room-night proxy.

@@ -1,0 +1,62 @@
+participant_code,group,background,pricing_familiarity_1_5,strategy,comfort_1_5,mae,rmse,mape_pct,mean_bias,mean_prediction,prediction_spread,underpriced_weeks,overpriced_weeks
+P-A-001,A,Hospitality student,1,Risk-averse underpricing,3,50.0,53.6951,12.6033,-50.0,346.6633,21.2992,6,0
+P-A-002,A,General management,2,Conservative price increase,3,53.3683,56.4781,13.454,-53.3683,343.295,20.2327,6,0
+P-A-003,A,Sales and marketing,3,Conservative price increase,2,35.1267,38.8451,8.8494,-35.1267,361.5367,17.5431,6,0
+P-A-004,A,Sales and marketing,2,Average of prior seasons,3,37.8467,39.8791,9.5415,-37.8467,358.8167,13.8382,6,0
+P-A-005,A,Hospitality student,3,Risk-averse underpricing,2,39.8217,41.8592,10.0349,-39.8217,356.8417,13.5809,6,0
+P-A-006,A,Travel/tourism,3,Last-year anchor,4,23.465,30.2903,5.9097,-20.985,375.6783,23.4329,4,2
+P-A-007,A,Hospitality student,1,Average of prior seasons,2,27.2617,31.426,6.8639,-15.2817,381.3817,29.3712,4,2
+P-A-008,A,Revenue management,2,Average of prior seasons,3,23.62,29.3192,5.9518,-23.62,373.0433,18.768,6,0
+P-A-009,A,General management,3,Visual pattern judgement,3,24.315,28.2596,6.1324,-24.315,372.3483,16.1063,6,0
+P-A-010,A,Sales and marketing,4,Average of prior seasons,5,27.9733,30.1081,7.052,-27.9733,368.69,12.2176,6,0
+P-A-011,A,Sales and marketing,3,Last-year anchor,4,56.425,58.0779,14.2261,-56.425,340.2383,15.2439,6,0
+P-A-012,A,Revenue management,3,Last-year anchor,2,44.1283,48.6208,11.1311,-44.1283,352.535,22.9003,6,0
+P-A-013,A,Data/analytics,3,Last-year anchor,1,57.8967,60.332,14.6012,-57.8967,338.7667,19.1375,6,0
+P-A-014,A,Travel/tourism,3,Risk-averse underpricing,2,55.735,57.7992,14.0535,-55.735,340.9283,17.0809,6,0
+P-A-015,A,Sales and marketing,2,Average of prior seasons,1,51.4583,53.993,12.97,-51.4583,345.205,17.6357,6,0
+P-A-016,A,Sales and marketing,3,Last-year anchor,2,25.1183,26.7443,6.3335,-14.5817,382.0817,24.9398,4,2
+P-A-017,A,Hospitality student,2,Conservative price increase,3,29.1433,30.4242,7.3469,-29.1433,367.52,9.5659,6,0
+P-A-018,A,Travel/tourism,3,Average of prior seasons,2,39.7783,43.7561,10.0218,-39.7783,356.885,19.3773,6,0
+P-A-019,A,Sales and marketing,3,Conservative price increase,3,25.88,30.4951,6.5228,-23.9167,372.7467,20.5596,5,1
+P-A-020,A,Data/analytics,2,Visual pattern judgement,3,40.9,44.0498,10.3093,-40.9,355.7633,17.7657,6,0
+P-A-021,A,Hospitality student,3,Visual pattern judgement,3,50.925,52.624,12.8408,-50.925,345.7383,14.876,6,0
+P-A-022,A,Hospitality student,4,Risk-averse underpricing,4,39.3967,44.3094,9.9217,-39.3967,357.2667,21.3422,6,0
+P-A-023,A,Revenue management,2,Average of prior seasons,1,44.16,46.9444,11.1322,-44.16,352.5033,17.3982,6,0
+P-A-024,A,Travel/tourism,4,Conservative price increase,3,25.025,33.6837,6.3026,-23.5483,373.115,25.9752,5,1
+P-A-025,A,Hotel operations,3,Last-year anchor,2,29.5717,35.6372,7.4481,-27.445,369.2183,24.2478,5,1
+P-A-026,A,Sales and marketing,3,Conservative price increase,2,43.6083,48.5909,10.9877,-43.6083,353.055,23.003,6,0
+P-A-027,A,Sales and marketing,2,Last-year anchor,3,28.435,29.6822,7.1706,-28.435,368.2283,9.7895,6,0
+P-A-028,A,Sales and marketing,1,Average of prior seasons,3,38.0183,44.8133,9.5726,-37.295,359.3683,26.38,5,1
+P-A-029,A,Hospitality student,2,Last-year anchor,3,40.9017,41.7783,10.3098,-40.9017,355.7617,9.0456,6,0
+P-A-030,A,Sales and marketing,1,Average of prior seasons,3,36.4483,40.1847,9.1903,-36.4483,360.215,18.7239,6,0
+P-A-031,A,Sales and marketing,1,Average of prior seasons,3,49.0117,50.1558,12.3561,-49.0117,347.6517,11.7196,6,0
+P-B-001,B,Hotel operations,4,Occupancy-led peak uplift,3,17.195,18.6557,4.3351,15.6983,412.3617,11.1104,1,5
+P-B-002,B,Revenue management,5,Occupancy-led peak uplift,4,9.325,10.6251,2.35,9.325,405.9883,5.9792,0,6
+P-B-003,B,Travel/tourism,3,Benchmark plus market adjustment,5,7.6167,8.1312,1.9208,-2.0333,394.63,8.6351,4,2
+P-B-004,B,Finance/accounting,4,Trend extrapolation with added context,4,20.9267,22.6866,5.2716,20.9267,417.59,10.4254,0,6
+P-B-005,B,Sales and marketing,3,Benchmark plus market adjustment,4,7.9517,8.797,2.0049,5.305,401.9683,8.2365,1,5
+P-B-006,B,Revenue management,4,Occupancy-led peak uplift,4,17.1283,18.2385,4.3178,17.1283,413.7917,7.0342,0,6
+P-B-007,B,General management,5,Demand-pressure adjustment,3,12.0583,14.9041,3.0399,12.0583,408.7217,9.6562,0,6
+P-B-008,B,Travel/tourism,4,Benchmark plus market adjustment,3,20.655,22.7666,5.2039,20.655,417.3183,11.1284,0,6
+P-B-009,B,Revenue management,3,Trend extrapolation with added context,4,15.2133,16.7118,3.8332,15.2133,411.8767,8.174,0,6
+P-B-010,B,General management,4,Revenue-manager judgement,3,13.7267,15.9372,3.4625,13.5367,410.2,8.821,1,5
+P-B-011,B,Sales and marketing,2,Trend extrapolation with added context,4,7.25,8.2579,1.8254,4.9133,401.5767,8.0388,1,5
+P-B-012,B,Sales and marketing,3,Trend extrapolation with added context,3,10.6,12.7707,2.6745,10.6,407.2633,7.3376,0,6
+P-B-013,B,Data/analytics,3,Occupancy-led peak uplift,3,10.9533,12.9761,2.7588,10.9533,407.6167,8.3161,0,6
+P-B-014,B,Travel/tourism,2,Trend extrapolation with added context,5,10.5517,11.142,2.6586,8.235,404.8983,8.7261,1,5
+P-B-015,B,Finance/accounting,3,Occupancy-led peak uplift,3,8.305,9.7757,2.092,1.5683,398.2317,11.3215,2,4
+P-B-016,B,Hospitality student,3,Demand-pressure adjustment,3,9.5133,11.8997,2.3955,6.8433,403.5067,11.3079,1,5
+P-B-017,B,Sales and marketing,4,Benchmark plus market adjustment,3,17.0383,18.2909,4.2935,17.0383,413.7017,7.8449,0,6
+P-B-018,B,Revenue management,4,Trend extrapolation with added context,5,15.975,17.9197,4.0295,15.975,412.6383,8.5058,0,6
+P-B-019,B,Travel/tourism,3,Revenue-manager judgement,2,6.9117,7.8355,1.7427,6.9117,403.575,4.0827,0,6
+P-B-020,B,Travel/tourism,3,Benchmark plus market adjustment,3,15.105,17.2423,3.8041,15.105,411.7683,9.9568,0,6
+P-B-021,B,Hospitality student,3,Trend extrapolation with added context,3,18.6,20.3099,4.686,18.6,415.2633,9.6413,0,6
+P-B-022,B,Data/analytics,3,Demand-pressure adjustment,3,8.94,10.3227,2.2554,8.94,405.6033,5.227,0,6
+P-B-023,B,Data/analytics,1,Trend extrapolation with added context,3,11.27,13.4691,2.8425,11.27,407.9333,7.8464,0,6
+P-B-024,B,Sales and marketing,4,Trend extrapolation with added context,3,8.6217,11.5276,2.1706,8.6217,405.285,9.0961,0,6
+P-B-025,B,Sales and marketing,2,Trend extrapolation with added context,5,10.2167,12.9135,2.5757,10.2167,406.88,8.7181,0,6
+P-B-026,B,Travel/tourism,4,Occupancy-led peak uplift,4,10.3733,12.788,2.6177,9.6933,406.3567,8.478,1,5
+P-B-027,B,Revenue management,4,Demand-pressure adjustment,4,8.06,10.0928,2.034,-6.11,390.5533,9.201,5,1
+P-B-028,B,Travel/tourism,3,Revenue-manager judgement,4,6.6383,7.4901,1.6718,5.285,401.9483,6.5972,2,4
+P-B-029,B,General management,3,Occupancy-led peak uplift,1,21.33,23.4615,5.3807,21.33,417.9933,10.1502,0,6
+P-B-030,B,Sales and marketing,2,Revenue-manager judgement,3,13.0583,16.1042,3.289,13.0583,409.7217,10.9263,0,6

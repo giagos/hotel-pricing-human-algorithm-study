@@ -1,0 +1,2 @@
+model,model_type,description,selected_order,selected_seasonal_order,validation_mae_2025,final_aic,mae,rmse,mape_pct,mean_bias,mean_prediction
+sarimax_tuned_backtest_2025,sarimax_classical_time_series,"Actual SARIMAX forecast: orders tuned on a 2025 backtest, final model fitted on 2023-2025 weekly high-season prices, scored on held-out 2026 prices.","(1, 0, 1)","(0, 0, 0, 0)",1.0253,71.9903,8.9917,9.0534,2.2662,-8.9917,387.6717

@@ -1,0 +1,367 @@
+participant_code,group,strategy,week_code,predicted_price,actual_2026_price,signed_error,absolute_error,pct_error
+P-A-001,A,Risk-averse underpricing,w7,335.36,398.53,-63.17,63.17,15.85
+P-A-001,A,Risk-averse underpricing,w8,350.93,397.12,-46.19,46.19,11.63
+P-A-001,A,Risk-averse underpricing,w9,339.47,395.33,-55.86,55.86,14.13
+P-A-001,A,Risk-averse underpricing,w10,372.34,396.35,-24.01,24.01,6.06
+P-A-001,A,Risk-averse underpricing,w11,366.88,396.35,-29.47,29.47,7.44
+P-A-001,A,Risk-averse underpricing,w12,315.0,396.3,-81.3,81.3,20.51
+P-A-002,A,Conservative price increase,w7,329.95,398.53,-68.58,68.58,17.21
+P-A-002,A,Conservative price increase,w8,348.29,397.12,-48.83,48.83,12.3
+P-A-002,A,Conservative price increase,w9,317.61,395.33,-77.72,77.72,19.66
+P-A-002,A,Conservative price increase,w10,368.18,396.35,-28.17,28.17,7.11
+P-A-002,A,Conservative price increase,w11,364.04,396.35,-32.31,32.31,8.15
+P-A-002,A,Conservative price increase,w12,331.7,396.3,-64.6,64.6,16.3
+P-A-003,A,Conservative price increase,w7,333.51,398.53,-65.02,65.02,16.31
+P-A-003,A,Conservative price increase,w8,359.25,397.12,-37.87,37.87,9.54
+P-A-003,A,Conservative price increase,w9,350.76,395.33,-44.57,44.57,11.27
+P-A-003,A,Conservative price increase,w10,372.43,396.35,-23.92,23.92,6.04
+P-A-003,A,Conservative price increase,w11,371.28,396.35,-25.07,25.07,6.33
+P-A-003,A,Conservative price increase,w12,381.99,396.3,-14.31,14.31,3.61
+P-A-004,A,Average of prior seasons,w7,346.74,398.53,-51.79,51.79,13.0
+P-A-004,A,Average of prior seasons,w8,380.26,397.12,-16.86,16.86,4.25
+P-A-004,A,Average of prior seasons,w9,341.31,395.33,-54.02,54.02,13.66
+P-A-004,A,Average of prior seasons,w10,358.97,396.35,-37.38,37.38,9.43
+P-A-004,A,Average of prior seasons,w11,360.22,396.35,-36.13,36.13,9.12
+P-A-004,A,Average of prior seasons,w12,365.4,396.3,-30.9,30.9,7.8
+P-A-005,A,Risk-averse underpricing,w7,351.51,398.53,-47.02,47.02,11.8
+P-A-005,A,Risk-averse underpricing,w8,332.36,397.12,-64.76,64.76,16.31
+P-A-005,A,Risk-averse underpricing,w9,361.4,395.33,-33.93,33.93,8.58
+P-A-005,A,Risk-averse underpricing,w10,365.0,396.35,-31.35,31.35,7.91
+P-A-005,A,Risk-averse underpricing,w11,370.91,396.35,-25.44,25.44,6.42
+P-A-005,A,Risk-averse underpricing,w12,359.87,396.3,-36.43,36.43,9.19
+P-A-006,A,Last-year anchor,w7,342.89,398.53,-55.64,55.64,13.96
+P-A-006,A,Last-year anchor,w8,385.65,397.12,-11.47,11.47,2.89
+P-A-006,A,Last-year anchor,w9,366.43,395.33,-28.9,28.9,7.31
+P-A-006,A,Last-year anchor,w10,396.87,396.35,0.52,0.52,0.13
+P-A-006,A,Last-year anchor,w11,359.01,396.35,-37.34,37.34,9.42
+P-A-006,A,Last-year anchor,w12,403.22,396.3,6.92,6.92,1.75
+P-A-007,A,Average of prior seasons,w7,347.98,398.53,-50.55,50.55,12.68
+P-A-007,A,Average of prior seasons,w8,357.72,397.12,-39.4,39.4,9.92
+P-A-007,A,Average of prior seasons,w9,390.89,395.33,-4.44,4.44,1.12
+P-A-007,A,Average of prior seasons,w10,363.11,396.35,-33.24,33.24,8.39
+P-A-007,A,Average of prior seasons,w11,409.45,396.35,13.1,13.1,3.31
+P-A-007,A,Average of prior seasons,w12,419.14,396.3,22.84,22.84,5.76
+P-A-008,A,Average of prior seasons,w7,375.63,398.53,-22.9,22.9,5.75
+P-A-008,A,Average of prior seasons,w8,364.76,397.12,-32.36,32.36,8.15
+P-A-008,A,Average of prior seasons,w9,394.13,395.33,-1.2,1.2,0.3
+P-A-008,A,Average of prior seasons,w10,348.2,396.35,-48.15,48.15,12.15
+P-A-008,A,Average of prior seasons,w11,394.79,396.35,-1.56,1.56,0.39
+P-A-008,A,Average of prior seasons,w12,360.75,396.3,-35.55,35.55,8.97
+P-A-009,A,Visual pattern judgement,w7,391.27,398.53,-7.26,7.26,1.82
+P-A-009,A,Visual pattern judgement,w8,359.92,397.12,-37.2,37.2,9.37
+P-A-009,A,Visual pattern judgement,w9,374.2,395.33,-21.13,21.13,5.34
+P-A-009,A,Visual pattern judgement,w10,347.21,396.35,-49.14,49.14,12.4
+P-A-009,A,Visual pattern judgement,w11,378.72,396.35,-17.63,17.63,4.45
+P-A-009,A,Visual pattern judgement,w12,382.77,396.3,-13.53,13.53,3.41
+P-A-010,A,Average of prior seasons,w7,364.87,398.53,-33.66,33.66,8.45
+P-A-010,A,Average of prior seasons,w8,365.62,397.12,-31.5,31.5,7.93
+P-A-010,A,Average of prior seasons,w9,353.91,395.33,-41.42,41.42,10.48
+P-A-010,A,Average of prior seasons,w10,389.75,396.35,-6.6,6.6,1.67
+P-A-010,A,Average of prior seasons,w11,363.51,396.35,-32.84,32.84,8.29
+P-A-010,A,Average of prior seasons,w12,374.48,396.3,-21.82,21.82,5.51
+P-A-011,A,Last-year anchor,w7,353.95,398.53,-44.58,44.58,11.19
+P-A-011,A,Last-year anchor,w8,345.99,397.12,-51.13,51.13,12.88
+P-A-011,A,Last-year anchor,w9,358.39,395.33,-36.94,36.94,9.34
+P-A-011,A,Last-year anchor,w10,329.05,396.35,-67.3,67.3,16.98
+P-A-011,A,Last-year anchor,w11,318.75,396.35,-77.6,77.6,19.58
+P-A-011,A,Last-year anchor,w12,335.3,396.3,-61.0,61.0,15.39
+P-A-012,A,Last-year anchor,w7,359.52,398.53,-39.01,39.01,9.79
+P-A-012,A,Last-year anchor,w8,383.55,397.12,-13.57,13.57,3.42
+P-A-012,A,Last-year anchor,w9,329.12,395.33,-66.21,66.21,16.75
+P-A-012,A,Last-year anchor,w10,336.12,396.35,-60.23,60.23,15.2
+P-A-012,A,Last-year anchor,w11,373.35,396.35,-23.0,23.0,5.8
+P-A-012,A,Last-year anchor,w12,333.55,396.3,-62.75,62.75,15.83
+P-A-013,A,Last-year anchor,w7,346.08,398.53,-52.45,52.45,13.16
+P-A-013,A,Last-year anchor,w8,361.72,397.12,-35.4,35.4,8.91
+P-A-013,A,Last-year anchor,w9,317.34,395.33,-77.99,77.99,19.73
+P-A-013,A,Last-year anchor,w10,315.0,396.35,-81.35,81.35,20.52
+P-A-013,A,Last-year anchor,w11,338.63,396.35,-57.72,57.72,14.56
+P-A-013,A,Last-year anchor,w12,353.83,396.3,-42.47,42.47,10.72
+P-A-014,A,Risk-averse underpricing,w7,357.03,398.53,-41.5,41.5,10.41
+P-A-014,A,Risk-averse underpricing,w8,338.07,397.12,-59.05,59.05,14.87
+P-A-014,A,Risk-averse underpricing,w9,345.8,395.33,-49.53,49.53,12.53
+P-A-014,A,Risk-averse underpricing,w10,329.59,396.35,-66.76,66.76,16.84
+P-A-014,A,Risk-averse underpricing,w11,360.08,396.35,-36.27,36.27,9.15
+P-A-014,A,Risk-averse underpricing,w12,315.0,396.3,-81.3,81.3,20.51
+P-A-015,A,Average of prior seasons,w7,334.29,398.53,-64.24,64.24,16.12
+P-A-015,A,Average of prior seasons,w8,336.67,397.12,-60.45,60.45,15.22
+P-A-015,A,Average of prior seasons,w9,335.05,395.33,-60.28,60.28,15.25
+P-A-015,A,Average of prior seasons,w10,361.17,396.35,-35.18,35.18,8.88
+P-A-015,A,Average of prior seasons,w11,330.67,396.35,-65.68,65.68,16.57
+P-A-015,A,Average of prior seasons,w12,373.38,396.3,-22.92,22.92,5.78
+P-A-016,A,Last-year anchor,w7,411.25,398.53,12.72,12.72,3.19
+P-A-016,A,Last-year anchor,w8,360.07,397.12,-37.05,37.05,9.33
+P-A-016,A,Last-year anchor,w9,377.18,395.33,-18.15,18.15,4.59
+P-A-016,A,Last-year anchor,w10,368.22,396.35,-28.13,28.13,7.1
+P-A-016,A,Last-year anchor,w11,360.58,396.35,-35.77,35.77,9.02
+P-A-016,A,Last-year anchor,w12,415.19,396.3,18.89,18.89,4.77
+P-A-017,A,Conservative price increase,w7,364.96,398.53,-33.57,33.57,8.42
+P-A-017,A,Conservative price increase,w8,363.45,397.12,-33.67,33.67,8.48
+P-A-017,A,Conservative price increase,w9,356.51,395.33,-38.82,38.82,9.82
+P-A-017,A,Conservative price increase,w10,375.08,396.35,-21.27,21.27,5.37
+P-A-017,A,Conservative price increase,w11,382.69,396.35,-13.66,13.66,3.45
+P-A-017,A,Conservative price increase,w12,362.43,396.3,-33.87,33.87,8.55
+P-A-018,A,Average of prior seasons,w7,350.12,398.53,-48.41,48.41,12.15
+P-A-018,A,Average of prior seasons,w8,329.45,397.12,-67.67,67.67,17.04
+P-A-018,A,Average of prior seasons,w9,374.66,395.33,-20.67,20.67,5.23
+P-A-018,A,Average of prior seasons,w10,345.01,396.35,-51.34,51.34,12.95
+P-A-018,A,Average of prior seasons,w11,360.51,396.35,-35.84,35.84,9.04
+P-A-018,A,Average of prior seasons,w12,381.56,396.3,-14.74,14.74,3.72
+P-A-019,A,Conservative price increase,w7,355.24,398.53,-43.29,43.29,10.86
+P-A-019,A,Conservative price increase,w8,394.92,397.12,-2.2,2.2,0.55
+P-A-019,A,Conservative price increase,w9,364.53,395.33,-30.8,30.8,7.79
+P-A-019,A,Conservative price increase,w10,364.58,396.35,-31.77,31.77,8.02
+P-A-019,A,Conservative price increase,w11,355.02,396.35,-41.33,41.33,10.43
+P-A-019,A,Conservative price increase,w12,402.19,396.3,5.89,5.89,1.49
+P-A-020,A,Visual pattern judgement,w7,352.61,398.53,-45.92,45.92,11.52
+P-A-020,A,Visual pattern judgement,w8,363.42,397.12,-33.7,33.7,8.49
+P-A-020,A,Visual pattern judgement,w9,365.25,395.33,-30.08,30.08,7.61
+P-A-020,A,Visual pattern judgement,w10,373.04,396.35,-23.31,23.31,5.88
+P-A-020,A,Visual pattern judgement,w11,322.35,396.35,-74.0,74.0,18.67
+P-A-020,A,Visual pattern judgement,w12,357.91,396.3,-38.39,38.39,9.69
+P-A-021,A,Visual pattern judgement,w7,361.5,398.53,-37.03,37.03,9.29
+P-A-021,A,Visual pattern judgement,w8,328.6,397.12,-68.52,68.52,17.25
+P-A-021,A,Visual pattern judgement,w9,337.78,395.33,-57.55,57.55,14.56
+P-A-021,A,Visual pattern judgement,w10,348.17,396.35,-48.18,48.18,12.16
+P-A-021,A,Visual pattern judgement,w11,333.84,396.35,-62.51,62.51,15.77
+P-A-021,A,Visual pattern judgement,w12,364.54,396.3,-31.76,31.76,8.01
+P-A-022,A,Risk-averse underpricing,w7,325.49,398.53,-73.04,73.04,18.33
+P-A-022,A,Risk-averse underpricing,w8,360.63,397.12,-36.49,36.49,9.19
+P-A-022,A,Risk-averse underpricing,w9,381.19,395.33,-14.14,14.14,3.58
+P-A-022,A,Risk-averse underpricing,w10,340.06,396.35,-56.29,56.29,14.2
+P-A-022,A,Risk-averse underpricing,w11,359.38,396.35,-36.97,36.97,9.33
+P-A-022,A,Risk-averse underpricing,w12,376.85,396.3,-19.45,19.45,4.91
+P-A-023,A,Average of prior seasons,w7,369.9,398.53,-28.63,28.63,7.18
+P-A-023,A,Average of prior seasons,w8,323.23,397.12,-73.89,73.89,18.61
+P-A-023,A,Average of prior seasons,w9,368.65,395.33,-26.68,26.68,6.75
+P-A-023,A,Average of prior seasons,w10,350.19,396.35,-46.16,46.16,11.65
+P-A-023,A,Average of prior seasons,w11,344.97,396.35,-51.38,51.38,12.96
+P-A-023,A,Average of prior seasons,w12,358.08,396.3,-38.22,38.22,9.64
+P-A-024,A,Conservative price increase,w7,338.71,398.53,-59.82,59.82,15.01
+P-A-024,A,Conservative price increase,w8,401.55,397.12,4.43,4.43,1.12
+P-A-024,A,Conservative price increase,w9,369.45,395.33,-25.88,25.88,6.55
+P-A-024,A,Conservative price increase,w10,385.62,396.35,-10.73,10.73,2.71
+P-A-024,A,Conservative price increase,w11,347.11,396.35,-49.24,49.24,12.42
+P-A-024,A,Conservative price increase,w12,396.25,396.3,-0.05,0.05,0.01
+P-A-025,A,Last-year anchor,w7,350.62,398.53,-47.91,47.91,12.02
+P-A-025,A,Last-year anchor,w8,365.26,397.12,-31.86,31.86,8.02
+P-A-025,A,Last-year anchor,w9,401.71,395.33,6.38,6.38,1.61
+P-A-025,A,Last-year anchor,w10,377.15,396.35,-19.2,19.2,4.84
+P-A-025,A,Last-year anchor,w11,334.79,396.35,-61.56,61.56,15.53
+P-A-025,A,Last-year anchor,w12,385.78,396.3,-10.52,10.52,2.65
+P-A-026,A,Conservative price increase,w7,318.64,398.53,-79.89,79.89,20.05
+P-A-026,A,Conservative price increase,w8,387.49,397.12,-9.63,9.63,2.42
+P-A-026,A,Conservative price increase,w9,356.32,395.33,-39.01,39.01,9.87
+P-A-026,A,Conservative price increase,w10,343.63,396.35,-52.72,52.72,13.3
+P-A-026,A,Conservative price increase,w11,347.26,396.35,-49.09,49.09,12.39
+P-A-026,A,Conservative price increase,w12,364.99,396.3,-31.31,31.31,7.9
+P-A-027,A,Last-year anchor,w7,369.47,398.53,-29.06,29.06,7.29
+P-A-027,A,Last-year anchor,w8,371.79,397.12,-25.33,25.33,6.38
+P-A-027,A,Last-year anchor,w9,348.73,395.33,-46.6,46.6,11.79
+P-A-027,A,Last-year anchor,w10,370.22,396.35,-26.13,26.13,6.59
+P-A-027,A,Last-year anchor,w11,374.81,396.35,-21.54,21.54,5.43
+P-A-027,A,Last-year anchor,w12,374.35,396.3,-21.95,21.95,5.54
+P-A-028,A,Average of prior seasons,w7,324.83,398.53,-73.7,73.7,18.49
+P-A-028,A,Average of prior seasons,w8,338.17,397.12,-58.95,58.95,14.84
+P-A-028,A,Average of prior seasons,w9,376.75,395.33,-18.58,18.58,4.7
+P-A-028,A,Average of prior seasons,w10,359.96,396.35,-36.39,36.39,9.18
+P-A-028,A,Average of prior seasons,w11,398.52,396.35,2.17,2.17,0.55
+P-A-028,A,Average of prior seasons,w12,357.98,396.3,-38.32,38.32,9.67
+P-A-029,A,Last-year anchor,w7,350.0,398.53,-48.53,48.53,12.18
+P-A-029,A,Last-year anchor,w8,350.16,397.12,-46.96,46.96,11.83
+P-A-029,A,Last-year anchor,w9,348.3,395.33,-47.03,47.03,11.9
+P-A-029,A,Last-year anchor,w10,364.04,396.35,-32.31,32.31,8.15
+P-A-029,A,Last-year anchor,w11,351.96,396.35,-44.39,44.39,11.2
+P-A-029,A,Last-year anchor,w12,370.11,396.3,-26.19,26.19,6.61
+P-A-030,A,Average of prior seasons,w7,372.18,398.53,-26.35,26.35,6.61
+P-A-030,A,Average of prior seasons,w8,351.35,397.12,-45.77,45.77,11.53
+P-A-030,A,Average of prior seasons,w9,357.8,395.33,-37.53,37.53,9.49
+P-A-030,A,Average of prior seasons,w10,332.07,396.35,-64.28,64.28,16.22
+P-A-030,A,Average of prior seasons,w11,360.6,396.35,-35.75,35.75,9.02
+P-A-030,A,Average of prior seasons,w12,387.29,396.3,-9.01,9.01,2.27
+P-A-031,A,Average of prior seasons,w7,343.22,398.53,-55.31,55.31,13.88
+P-A-031,A,Average of prior seasons,w8,362.99,397.12,-34.13,34.13,8.59
+P-A-031,A,Average of prior seasons,w9,344.14,395.33,-51.19,51.19,12.95
+P-A-031,A,Average of prior seasons,w10,359.81,396.35,-36.54,36.54,9.22
+P-A-031,A,Average of prior seasons,w11,331.53,396.35,-64.82,64.82,16.35
+P-A-031,A,Average of prior seasons,w12,344.22,396.3,-52.08,52.08,13.14
+P-B-001,B,Occupancy-led peak uplift,w7,414.15,398.53,15.62,15.62,3.92
+P-B-001,B,Occupancy-led peak uplift,w8,423.97,397.12,26.85,26.85,6.76
+P-B-001,B,Occupancy-led peak uplift,w9,418.17,395.33,22.84,22.84,5.78
+P-B-001,B,Occupancy-led peak uplift,w10,409.52,396.35,13.17,13.17,3.32
+P-B-001,B,Occupancy-led peak uplift,w11,391.86,396.35,-4.49,4.49,1.13
+P-B-001,B,Occupancy-led peak uplift,w12,416.5,396.3,20.2,20.2,5.1
+P-B-002,B,Occupancy-led peak uplift,w7,413.82,398.53,15.29,15.29,3.84
+P-B-002,B,Occupancy-led peak uplift,w8,406.6,397.12,9.48,9.48,2.39
+P-B-002,B,Occupancy-led peak uplift,w9,408.88,395.33,13.55,13.55,3.43
+P-B-002,B,Occupancy-led peak uplift,w10,400.38,396.35,4.03,4.03,1.02
+P-B-002,B,Occupancy-led peak uplift,w11,397.61,396.35,1.26,1.26,0.32
+P-B-002,B,Occupancy-led peak uplift,w12,408.64,396.3,12.34,12.34,3.11
+P-B-003,B,Benchmark plus market adjustment,w7,404.31,398.53,5.78,5.78,1.45
+P-B-003,B,Benchmark plus market adjustment,w8,386.54,397.12,-10.58,10.58,2.66
+P-B-003,B,Benchmark plus market adjustment,w9,406.3,395.33,10.97,10.97,2.77
+P-B-003,B,Benchmark plus market adjustment,w10,392.46,396.35,-3.89,3.89,0.98
+P-B-003,B,Benchmark plus market adjustment,w11,391.46,396.35,-4.89,4.89,1.23
+P-B-003,B,Benchmark plus market adjustment,w12,386.71,396.3,-9.59,9.59,2.42
+P-B-004,B,Trend extrapolation with added context,w7,430.0,398.53,31.47,31.47,7.9
+P-B-004,B,Trend extrapolation with added context,w8,425.14,397.12,28.02,28.02,7.06
+P-B-004,B,Trend extrapolation with added context,w9,406.26,395.33,10.93,10.93,2.76
+P-B-004,B,Trend extrapolation with added context,w10,421.2,396.35,24.85,24.85,6.27
+P-B-004,B,Trend extrapolation with added context,w11,403.85,396.35,7.5,7.5,1.89
+P-B-004,B,Trend extrapolation with added context,w12,419.09,396.3,22.79,22.79,5.75
+P-B-005,B,Benchmark plus market adjustment,w7,403.94,398.53,5.41,5.41,1.36
+P-B-005,B,Benchmark plus market adjustment,w8,409.61,397.12,12.49,12.49,3.15
+P-B-005,B,Benchmark plus market adjustment,w9,387.39,395.33,-7.94,7.94,2.01
+P-B-005,B,Benchmark plus market adjustment,w10,397.63,396.35,1.28,1.28,0.32
+P-B-005,B,Benchmark plus market adjustment,w11,405.55,396.35,9.2,9.2,2.32
+P-B-005,B,Benchmark plus market adjustment,w12,407.69,396.3,11.39,11.39,2.87
+P-B-006,B,Occupancy-led peak uplift,w7,422.93,398.53,24.4,24.4,6.12
+P-B-006,B,Occupancy-led peak uplift,w8,405.79,397.12,8.67,8.67,2.18
+P-B-006,B,Occupancy-led peak uplift,w9,418.63,395.33,23.3,23.3,5.89
+P-B-006,B,Occupancy-led peak uplift,w10,416.02,396.35,19.67,19.67,4.96
+P-B-006,B,Occupancy-led peak uplift,w11,405.34,396.35,8.99,8.99,2.27
+P-B-006,B,Occupancy-led peak uplift,w12,414.04,396.3,17.74,17.74,4.48
+P-B-007,B,Demand-pressure adjustment,w7,405.1,398.53,6.57,6.57,1.65
+P-B-007,B,Demand-pressure adjustment,w8,414.44,397.12,17.32,17.32,4.36
+P-B-007,B,Demand-pressure adjustment,w9,398.78,395.33,3.45,3.45,0.87
+P-B-007,B,Demand-pressure adjustment,w10,402.53,396.35,6.18,6.18,1.56
+P-B-007,B,Demand-pressure adjustment,w11,406.13,396.35,9.78,9.78,2.47
+P-B-007,B,Demand-pressure adjustment,w12,425.35,396.3,29.05,29.05,7.33
+P-B-008,B,Benchmark plus market adjustment,w7,429.21,398.53,30.68,30.68,7.7
+P-B-008,B,Benchmark plus market adjustment,w8,421.39,397.12,24.27,24.27,6.11
+P-B-008,B,Benchmark plus market adjustment,w9,409.37,395.33,14.04,14.04,3.55
+P-B-008,B,Benchmark plus market adjustment,w10,429.5,396.35,33.15,33.15,8.36
+P-B-008,B,Benchmark plus market adjustment,w11,402.44,396.35,6.09,6.09,1.54
+P-B-008,B,Benchmark plus market adjustment,w12,412.0,396.3,15.7,15.7,3.96
+P-B-009,B,Trend extrapolation with added context,w7,421.06,398.53,22.53,22.53,5.65
+P-B-009,B,Trend extrapolation with added context,w8,410.75,397.12,13.63,13.63,3.43
+P-B-009,B,Trend extrapolation with added context,w9,404.87,395.33,9.54,9.54,2.41
+P-B-009,B,Trend extrapolation with added context,w10,422.38,396.35,26.03,26.03,6.57
+P-B-009,B,Trend extrapolation with added context,w11,402.76,396.35,6.41,6.41,1.62
+P-B-009,B,Trend extrapolation with added context,w12,409.44,396.3,13.14,13.14,3.32
+P-B-010,B,Revenue-manager judgement,w7,397.96,398.53,-0.57,0.57,0.14
+P-B-010,B,Revenue-manager judgement,w8,415.79,397.12,18.67,18.67,4.7
+P-B-010,B,Revenue-manager judgement,w9,402.28,395.33,6.95,6.95,1.76
+P-B-010,B,Revenue-manager judgement,w10,415.42,396.35,19.07,19.07,4.81
+P-B-010,B,Revenue-manager judgement,w11,408.78,396.35,12.43,12.43,3.14
+P-B-010,B,Revenue-manager judgement,w12,420.97,396.3,24.67,24.67,6.23
+P-B-011,B,Trend extrapolation with added context,w7,412.05,398.53,13.52,13.52,3.39
+P-B-011,B,Trend extrapolation with added context,w8,407.96,397.12,10.84,10.84,2.73
+P-B-011,B,Trend extrapolation with added context,w9,397.06,395.33,1.73,1.73,0.44
+P-B-011,B,Trend extrapolation with added context,w10,389.34,396.35,-7.01,7.01,1.77
+P-B-011,B,Trend extrapolation with added context,w11,400.4,396.35,4.05,4.05,1.02
+P-B-011,B,Trend extrapolation with added context,w12,402.65,396.3,6.35,6.35,1.6
+P-B-012,B,Trend extrapolation with added context,w7,403.13,398.53,4.6,4.6,1.15
+P-B-012,B,Trend extrapolation with added context,w8,413.42,397.12,16.3,16.3,4.1
+P-B-012,B,Trend extrapolation with added context,w9,417.95,395.33,22.62,22.62,5.72
+P-B-012,B,Trend extrapolation with added context,w10,406.98,396.35,10.63,10.63,2.68
+P-B-012,B,Trend extrapolation with added context,w11,404.42,396.35,8.07,8.07,2.04
+P-B-012,B,Trend extrapolation with added context,w12,397.68,396.3,1.38,1.38,0.35
+P-B-013,B,Occupancy-led peak uplift,w7,418.0,398.53,19.47,19.47,4.89
+P-B-013,B,Occupancy-led peak uplift,w8,404.37,397.12,7.25,7.25,1.83
+P-B-013,B,Occupancy-led peak uplift,w9,397.02,395.33,1.69,1.69,0.43
+P-B-013,B,Occupancy-led peak uplift,w10,400.46,396.35,4.11,4.11,1.04
+P-B-013,B,Occupancy-led peak uplift,w11,410.98,396.35,14.63,14.63,3.69
+P-B-013,B,Occupancy-led peak uplift,w12,414.87,396.3,18.57,18.57,4.69
+P-B-014,B,Trend extrapolation with added context,w7,414.44,398.53,15.91,15.91,3.99
+P-B-014,B,Trend extrapolation with added context,w8,405.57,397.12,8.45,8.45,2.13
+P-B-014,B,Trend extrapolation with added context,w9,401.88,395.33,6.55,6.55,1.66
+P-B-014,B,Trend extrapolation with added context,w10,410.7,396.35,14.35,14.35,3.62
+P-B-014,B,Trend extrapolation with added context,w11,389.4,396.35,-6.95,6.95,1.75
+P-B-014,B,Trend extrapolation with added context,w12,407.4,396.3,11.1,11.1,2.8
+P-B-015,B,Occupancy-led peak uplift,w7,413.94,398.53,15.41,15.41,3.87
+P-B-015,B,Occupancy-led peak uplift,w8,401.38,397.12,4.26,4.26,1.07
+P-B-015,B,Occupancy-led peak uplift,w9,390.88,395.33,-4.45,4.45,1.13
+P-B-015,B,Occupancy-led peak uplift,w10,401.54,396.35,5.19,5.19,1.31
+P-B-015,B,Occupancy-led peak uplift,w11,380.59,396.35,-15.76,15.76,3.98
+P-B-015,B,Occupancy-led peak uplift,w12,401.06,396.3,4.76,4.76,1.2
+P-B-016,B,Demand-pressure adjustment,w7,421.69,398.53,23.16,23.16,5.81
+P-B-016,B,Demand-pressure adjustment,w8,400.09,397.12,2.97,2.97,0.75
+P-B-016,B,Demand-pressure adjustment,w9,401.96,395.33,6.63,6.63,1.68
+P-B-016,B,Demand-pressure adjustment,w10,388.34,396.35,-8.01,8.01,2.02
+P-B-016,B,Demand-pressure adjustment,w11,398.88,396.35,2.53,2.53,0.64
+P-B-016,B,Demand-pressure adjustment,w12,410.08,396.3,13.78,13.78,3.48
+P-B-017,B,Benchmark plus market adjustment,w7,418.84,398.53,20.31,20.31,5.1
+P-B-017,B,Benchmark plus market adjustment,w8,420.25,397.12,23.13,23.13,5.82
+P-B-017,B,Benchmark plus market adjustment,w9,406.62,395.33,11.29,11.29,2.86
+P-B-017,B,Benchmark plus market adjustment,w10,411.48,396.35,15.13,15.13,3.82
+P-B-017,B,Benchmark plus market adjustment,w11,422.01,396.35,25.66,25.66,6.47
+P-B-017,B,Benchmark plus market adjustment,w12,403.01,396.3,6.71,6.71,1.69
+P-B-018,B,Trend extrapolation with added context,w7,405.68,398.53,7.15,7.15,1.79
+P-B-018,B,Trend extrapolation with added context,w8,419.72,397.12,22.6,22.6,5.69
+P-B-018,B,Trend extrapolation with added context,w9,417.42,395.33,22.09,22.09,5.59
+P-B-018,B,Trend extrapolation with added context,w10,410.76,396.35,14.41,14.41,3.64
+P-B-018,B,Trend extrapolation with added context,w11,421.9,396.35,25.55,25.55,6.45
+P-B-018,B,Trend extrapolation with added context,w12,400.35,396.3,4.05,4.05,1.02
+P-B-019,B,Revenue-manager judgement,w7,406.1,398.53,7.57,7.57,1.9
+P-B-019,B,Revenue-manager judgement,w8,407.08,397.12,9.96,9.96,2.51
+P-B-019,B,Revenue-manager judgement,w9,408.23,395.33,12.9,12.9,3.26
+P-B-019,B,Revenue-manager judgement,w10,401.77,396.35,5.42,5.42,1.37
+P-B-019,B,Revenue-manager judgement,w11,399.54,396.35,3.19,3.19,0.8
+P-B-019,B,Revenue-manager judgement,w12,398.73,396.3,2.43,2.43,0.61
+P-B-020,B,Benchmark plus market adjustment,w7,420.5,398.53,21.97,21.97,5.51
+P-B-020,B,Benchmark plus market adjustment,w8,425.77,397.12,28.65,28.65,7.21
+P-B-020,B,Benchmark plus market adjustment,w9,398.55,395.33,3.22,3.22,0.81
+P-B-020,B,Benchmark plus market adjustment,w10,405.22,396.35,8.87,8.87,2.24
+P-B-020,B,Benchmark plus market adjustment,w11,409.45,396.35,13.1,13.1,3.31
+P-B-020,B,Benchmark plus market adjustment,w12,411.12,396.3,14.82,14.82,3.74
+P-B-021,B,Trend extrapolation with added context,w7,425.62,398.53,27.09,27.09,6.8
+P-B-021,B,Trend extrapolation with added context,w8,410.44,397.12,13.32,13.32,3.35
+P-B-021,B,Trend extrapolation with added context,w9,398.61,395.33,3.28,3.28,0.83
+P-B-021,B,Trend extrapolation with added context,w10,421.95,396.35,25.6,25.6,6.46
+P-B-021,B,Trend extrapolation with added context,w11,416.39,396.35,20.04,20.04,5.06
+P-B-021,B,Trend extrapolation with added context,w12,418.57,396.3,22.27,22.27,5.62
+P-B-022,B,Demand-pressure adjustment,w7,406.68,398.53,8.15,8.15,2.05
+P-B-022,B,Demand-pressure adjustment,w8,402.59,397.12,5.47,5.47,1.38
+P-B-022,B,Demand-pressure adjustment,w9,414.41,395.33,19.08,19.08,4.83
+P-B-022,B,Demand-pressure adjustment,w10,401.51,396.35,5.16,5.16,1.3
+P-B-022,B,Demand-pressure adjustment,w11,407.97,396.35,11.62,11.62,2.93
+P-B-022,B,Demand-pressure adjustment,w12,400.46,396.3,4.16,4.16,1.05
+P-B-023,B,Trend extrapolation with added context,w7,407.49,398.53,8.96,8.96,2.25
+P-B-023,B,Trend extrapolation with added context,w8,415.58,397.12,18.46,18.46,4.65
+P-B-023,B,Trend extrapolation with added context,w9,419.25,395.33,23.92,23.92,6.05
+P-B-023,B,Trend extrapolation with added context,w10,399.75,396.35,3.4,3.4,0.86
+P-B-023,B,Trend extrapolation with added context,w11,402.17,396.35,5.82,5.82,1.47
+P-B-023,B,Trend extrapolation with added context,w12,403.36,396.3,7.06,7.06,1.78
+P-B-024,B,Trend extrapolation with added context,w7,422.19,398.53,23.66,23.66,5.94
+P-B-024,B,Trend extrapolation with added context,w8,397.95,397.12,0.83,0.83,0.21
+P-B-024,B,Trend extrapolation with added context,w9,402.76,395.33,7.43,7.43,1.88
+P-B-024,B,Trend extrapolation with added context,w10,408.68,396.35,12.33,12.33,3.11
+P-B-024,B,Trend extrapolation with added context,w11,400.99,396.35,4.64,4.64,1.17
+P-B-024,B,Trend extrapolation with added context,w12,399.14,396.3,2.84,2.84,0.72
+P-B-025,B,Trend extrapolation with added context,w7,408.35,398.53,9.82,9.82,2.46
+P-B-025,B,Trend extrapolation with added context,w8,399.96,397.12,2.84,2.84,0.72
+P-B-025,B,Trend extrapolation with added context,w9,399.05,395.33,3.72,3.72,0.94
+P-B-025,B,Trend extrapolation with added context,w10,422.65,396.35,26.3,26.3,6.64
+P-B-025,B,Trend extrapolation with added context,w11,402.73,396.35,6.38,6.38,1.61
+P-B-025,B,Trend extrapolation with added context,w12,408.54,396.3,12.24,12.24,3.09
+P-B-026,B,Occupancy-led peak uplift,w7,396.49,398.53,-2.04,2.04,0.51
+P-B-026,B,Occupancy-led peak uplift,w8,405.76,397.12,8.64,8.64,2.18
+P-B-026,B,Occupancy-led peak uplift,w9,410.59,395.33,15.26,15.26,3.86
+P-B-026,B,Occupancy-led peak uplift,w10,420.79,396.35,24.44,24.44,6.17
+P-B-026,B,Occupancy-led peak uplift,w11,401.31,396.35,4.96,4.96,1.25
+P-B-026,B,Occupancy-led peak uplift,w12,403.2,396.3,6.9,6.9,1.74
+P-B-027,B,Demand-pressure adjustment,w7,391.95,398.53,-6.58,6.58,1.65
+P-B-027,B,Demand-pressure adjustment,w8,396.29,397.12,-0.83,0.83,0.21
+P-B-027,B,Demand-pressure adjustment,w9,376.76,395.33,-18.57,18.57,4.7
+P-B-027,B,Demand-pressure adjustment,w10,393.16,396.35,-3.19,3.19,0.8
+P-B-027,B,Demand-pressure adjustment,w11,383.01,396.35,-13.34,13.34,3.37
+P-B-027,B,Demand-pressure adjustment,w12,402.15,396.3,5.85,5.85,1.48
+P-B-028,B,Revenue-manager judgement,w7,409.13,398.53,10.6,10.6,2.66
+P-B-028,B,Revenue-manager judgement,w8,406.54,397.12,9.42,9.42,2.37
+P-B-028,B,Revenue-manager judgement,w9,394.04,395.33,-1.29,1.29,0.33
+P-B-028,B,Revenue-manager judgement,w10,405.26,396.35,8.91,8.91,2.25
+P-B-028,B,Revenue-manager judgement,w11,393.58,396.35,-2.77,2.77,0.7
+P-B-028,B,Revenue-manager judgement,w12,403.14,396.3,6.84,6.84,1.73
+P-B-029,B,Occupancy-led peak uplift,w7,410.95,398.53,12.42,12.42,3.12
+P-B-029,B,Occupancy-led peak uplift,w8,420.0,397.12,22.88,22.88,5.76
+P-B-029,B,Occupancy-led peak uplift,w9,430.0,395.33,34.67,34.67,8.77
+P-B-029,B,Occupancy-led peak uplift,w10,403.32,396.35,6.97,6.97,1.76
+P-B-029,B,Occupancy-led peak uplift,w11,427.86,396.35,31.51,31.51,7.95
+P-B-029,B,Occupancy-led peak uplift,w12,415.83,396.3,19.53,19.53,4.93
+P-B-030,B,Revenue-manager judgement,w7,414.88,398.53,16.35,16.35,4.1
+P-B-030,B,Revenue-manager judgement,w8,428.32,397.12,31.2,31.2,7.86
+P-B-030,B,Revenue-manager judgement,w9,401.07,395.33,5.74,5.74,1.45
+P-B-030,B,Revenue-manager judgement,w10,402.87,396.35,6.52,6.52,1.65
+P-B-030,B,Revenue-manager judgement,w11,411.45,396.35,15.1,15.1,3.81
+P-B-030,B,Revenue-manager judgement,w12,399.74,396.3,3.44,3.44,0.87

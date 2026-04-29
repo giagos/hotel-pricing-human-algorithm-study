@@ -1,0 +1,10 @@
+Check,Best method,Second-best method,Does main conclusion change? yes/no,Comment
+Main ranking using MAE,Booking-informed ML uplift model,Group B human mean participant,no,Ranking based on MAE.
+Ranking using RMSE,Booking-informed ML uplift model,Group B human mean participant,no,Ranking based on RMSE.
+Ranking using MAPE,Booking-informed ML uplift model,Group B human mean participant,no,Ranking based on MAPE.
+Ranking using mean absolute bias,Booking-informed ML uplift model,Group B human mean participant,no,Ranking based on Mean absolute bias.
+Ranking including weekly SARIMAX diagnostic,Weekly SARIMAX diagnostic model,Booking-informed ML uplift model,yes,Ranking based on MAE.
+Ranking excluding human groups,Booking-informed ML uplift model,Calibrated strict daily SARIMAX model,no,Ranking based on MAE.
+Ranking excluding models,Group B human mean participant,Group A human mean participant,no,Ranking based on MAE.
+ML without booking features if available,Booking-informed ML uplift model,ML without booking features,no,Ranking based on MAE.
+SARIMAX raw instead of calibrated,Booking-informed ML uplift model,Group B human mean participant,no,Ranking based on MAE.

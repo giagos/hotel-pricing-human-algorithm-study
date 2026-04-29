@@ -1,0 +1,17 @@
+# Local Python environment
+.venv/
+
+# Personal editor settings
+.vscode/
+
+# Python and Jupyter temporary files
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# System files
+Thumbs.db
+.DS_Store
+
+# Generation/provenance files kept outside submission-facing materials
+do_not_upload_generation_files/

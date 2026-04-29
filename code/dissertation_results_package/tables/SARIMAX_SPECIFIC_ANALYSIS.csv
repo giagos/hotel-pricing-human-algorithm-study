@@ -1,0 +1,10 @@
+Item,Value
+Selected order,"(0, 1, 1)"
+Selected seasonal order,"(1, 0, 1, 7)"
+Exogenous variables used,"year_index, day_sin, day_cos, weekday_sin, weekday_cos, month_sin, month_cos, source_period_number, peak_window"
+Variables removed,"source_room_rate_estimate, exaggeration_factor, source_rate_signal"
+Historical uplift calibration value,11.9092
+Raw MAE,26.6783
+Calibrated MAE,14.7683
+Raw bias,-26.6783
+Calibrated bias,-14.7683

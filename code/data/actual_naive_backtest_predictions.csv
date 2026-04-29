@@ -1,0 +1,13 @@
+model,validation_year,training_source_year,week_code,predicted_price,actual_price,signed_error,absolute_error,pct_error
+naive_previous_year_same_week_backtest,2024,2023,w7,318.43,339.49,-21.06,21.06,6.2
+naive_previous_year_same_week_backtest,2024,2023,w8,314.67,340.28,-25.61,25.61,7.53
+naive_previous_year_same_week_backtest,2024,2023,w9,319.19,339.21,-20.02,20.02,5.9
+naive_previous_year_same_week_backtest,2024,2023,w10,316.91,338.78,-21.87,21.87,6.46
+naive_previous_year_same_week_backtest,2024,2023,w11,314.55,340.86,-26.31,26.31,7.72
+naive_previous_year_same_week_backtest,2024,2023,w12,315.22,342.41,-27.19,27.19,7.94
+naive_previous_year_same_week_backtest,2025,2024,w7,339.49,364.48,-24.99,24.99,6.86
+naive_previous_year_same_week_backtest,2025,2024,w8,340.28,363.81,-23.53,23.53,6.47
+naive_previous_year_same_week_backtest,2025,2024,w9,339.21,362.93,-23.72,23.72,6.54
+naive_previous_year_same_week_backtest,2025,2024,w10,338.78,365.56,-26.78,26.78,7.33
+naive_previous_year_same_week_backtest,2025,2024,w11,340.86,362.67,-21.81,21.81,6.01
+naive_previous_year_same_week_backtest,2025,2024,w12,342.41,365.34,-22.93,22.93,6.28

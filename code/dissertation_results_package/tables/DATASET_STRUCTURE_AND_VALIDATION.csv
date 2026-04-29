@@ -1,0 +1,8 @@
+File name,Unit of observation,Rows,Columns,Years covered,Main role in dissertation,Used by models? yes/no,Used by human participants? yes/no,Notes
+anonymized_augmented_booking_log.csv,Booking record,12042,39,2023-2025,"Booking-level customer, channel, rate, revenue, and ML booking-signal context.",yes,no,Missing modelling values: 0; invalid adults-only records: 0; excluded by package: 0.
+anonymized_augmented_daily_room_nights.csv,Hotel operating day,552,27,2023-2025,"Daily occupancy, public rate, revenue, validation, SARIMAX, and ML modelling base.",yes,no,"Capacity 120; max occupied rooms 120; exceeded capacity: False; active months: 5, 6, 7, 8, 9, 10."
+anonymized_augmented_room_night_log.csv,Occupied room-night,59392,8,2023-2025,Room-night capacity and duplicate-booking validation.,no,no,Duplicate room-night bookings: 0.
+participant_responses.csv,Human participant response row,61,13,2026 target exercise,Human pricing decision-study response data.,no,yes,"Participant-level forecasts for w7-w12 plus familiarity, comfort, and strategy fields."
+forecasting_training_prices.csv,Training year with weekly decision-window prices,3,37,2023-2025,Research instrument context and model training summary for the six target windows.,yes,yes,"Contains historical w7-w12 prices, ADR, and occupancy shown as forecasting context."
+participant_decision_template.csv,Blank participant instrument row,0,13,2026 target exercise,Human research instrument template.,no,yes,Template/instrument file; not scored directly.
+human_group_performance_summary.csv,Human group summary,2,12,2026 target exercise,Group A and Group B comparison summary.,no,no,Derived summary for final comparison.

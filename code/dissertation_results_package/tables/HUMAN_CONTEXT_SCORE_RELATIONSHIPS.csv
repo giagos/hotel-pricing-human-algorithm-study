@@ -1,0 +1,9 @@
+Relationship,Correlation type,Correlation value,p-value,Direction,Interpretation
+Familiarity score vs MAE,Pearson,-0.356,0.0049,negative,Associated with lower error
+Familiarity score vs MAE,Spearman,-0.3275,0.01,negative,Associated with lower error
+Comfort score vs MAE,Pearson,-0.4711,0.0001,negative,Associated with lower error
+Comfort score vs MAE,Spearman,-0.4873,0.0001,negative,Associated with lower error
+Familiarity score vs bias,Pearson,0.4174,0.0008,positive,Associated with more positive bias
+Familiarity score vs bias,Spearman,0.4475,0.0003,positive,Associated with more positive bias
+Comfort score vs bias,Pearson,0.3883,0.002,positive,Associated with more positive bias
+Comfort score vs bias,Spearman,0.3562,0.0048,positive,Associated with more positive bias

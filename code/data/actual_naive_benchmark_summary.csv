@@ -1,0 +1,2 @@
+model,model_type,description,mae,rmse,mape_pct,mean_bias,mean_prediction
+naive_2025_same_week,naive_benchmark,Actual naive forecast: 2026 w7-w12 prices predicted using the same-week actual hotel prices from 2025.,32.5317,32.5566,8.2017,-32.5317,364.1317

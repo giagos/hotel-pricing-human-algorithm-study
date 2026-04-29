@@ -1,0 +1,6 @@
+model,validation_year,training_rows,validation_rows,feature_count,booking_feature_count,weekly_window_mae,weekly_window_rmse,weekly_window_mape_pct,daily_mae,daily_rmse,daily_mape_pct
+ridge_booking_informed_uplift_alpha_1,2025,184,184,34,19,2.1027,2.4852,0.5772,6.6882,8.8821,2.6654
+ridge_booking_informed_uplift_alpha_5,2025,184,184,34,19,1.8253,2.1377,0.5011,6.5083,8.4311,2.5905
+gradient_boosting_booking_informed_depth_2,2025,184,184,34,19,2.2189,2.4323,0.6091,6.2304,8.827,2.3825
+random_forest_booking_informed_leaf_4,2025,184,184,34,19,1.8086,2.1623,0.4964,6.115,8.421,2.3327
+hist_gradient_boosting_booking_informed,2025,184,184,34,19,2.3315,2.5023,0.64,6.8635,9.5272,2.6077

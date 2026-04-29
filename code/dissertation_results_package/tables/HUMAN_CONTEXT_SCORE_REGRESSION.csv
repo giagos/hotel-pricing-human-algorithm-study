@@ -1,0 +1,10 @@
+Model,Term,Coefficient,Std error,t statistic,p-value,N
+MAE = group + familiarity + comfort,Intercept,45.3078,4.468,10.1404,0.0,61
+MAE = group + familiarity + comfort,Group B dummy,-24.1706,2.4713,-9.7806,0.0,61
+MAE = group + familiarity + comfort,Pricing familiarity score,-0.1013,1.1977,-0.0846,0.9329,61
+MAE = group + familiarity + comfort,Pricing comfort score,-2.4335,1.1898,-2.0453,0.0455,61
+MAE = group + familiarity + comfort + group*familiarity,Intercept,48.22,5.2141,9.2481,0.0,61
+MAE = group + familiarity + comfort + group*familiarity,Group B dummy,-31.7003,7.4001,-4.2838,0.0001,61
+MAE = group + familiarity + comfort + group*familiarity,Pricing familiarity score,-1.4067,1.701,-0.827,0.4117,61
+MAE = group + familiarity + comfort + group*familiarity,Pricing comfort score,-2.3101,1.1936,-1.9355,0.058,61
+MAE = group + familiarity + comfort + group*familiarity,Group B x familiarity,2.588,2.3979,1.0793,0.2851,61

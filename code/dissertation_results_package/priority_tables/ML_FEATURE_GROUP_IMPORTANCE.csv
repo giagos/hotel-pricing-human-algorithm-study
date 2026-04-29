@@ -1,0 +1,7 @@
+Feature group,Number of features,Total importance,Average importance
+calendar,7,2.7461,0.3923
+season-position,3,0.0205,0.0068
+occupancy-derived,2,-0.0301,-0.015
+other,1,-0.0324,-0.0324
+lagged price,2,-0.0535,-0.0268
+booking-derived,19,-0.1291,-0.0068

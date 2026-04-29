@@ -1,0 +1,5 @@
+Comparison,Group A mean,Group B mean,Mean difference A minus B,Median difference A minus B,Independent-samples t statistic,Independent-samples t-test p-value,Mann-Whitney U statistic,Mann-Whitney U p-value,Cohen d A minus B,Cliff delta A versus B,Bootstrap 95% CI low A minus B,Bootstrap 95% CI high A minus B
+MAE,38.5408,12.3703,26.1705,28.62,12.3084,0.0,930.0,0.0,3.1152,1.0,22.0473,30.2872
+Bias,-37.5315,10.8954,-48.4269,-50.1734,-19.2394,0.0,0.0,0.0,-4.8813,-1.0,-53.2236,-43.5148
+Familiarity,2.4839,3.2667,-0.7828,0.0,-3.4015,0.0012,259.5,0.0018,-0.8714,-0.4419,-1.243,-0.3269
+Comfort,2.6774,3.4667,-0.7892,0.0,-3.4086,0.0012,250.0,0.0009,-0.8728,-0.4624,-1.243,-0.3344

@@ -1,0 +1,7 @@
+model,model_type,selected_model_label,week_code,predicted_price,actual_2026_price,signed_error,absolute_error,pct_error
+ml_booking_informed_daily_uplift_tuned_2025,booking_informed_machine_learning_regression,random_forest_booking_informed_leaf_4,w7,387.61,398.53,-10.92,10.92,2.74
+ml_booking_informed_daily_uplift_tuned_2025,booking_informed_machine_learning_regression,random_forest_booking_informed_leaf_4,w8,387.26,397.12,-9.86,9.86,2.48
+ml_booking_informed_daily_uplift_tuned_2025,booking_informed_machine_learning_regression,random_forest_booking_informed_leaf_4,w9,386.14,395.33,-9.19,9.19,2.32
+ml_booking_informed_daily_uplift_tuned_2025,booking_informed_machine_learning_regression,random_forest_booking_informed_leaf_4,w10,389.69,396.35,-6.66,6.66,1.68
+ml_booking_informed_daily_uplift_tuned_2025,booking_informed_machine_learning_regression,random_forest_booking_informed_leaf_4,w11,385.79,396.35,-10.56,10.56,2.67
+ml_booking_informed_daily_uplift_tuned_2025,booking_informed_machine_learning_regression,random_forest_booking_informed_leaf_4,w12,388.11,396.3,-8.19,8.19,2.07

@@ -1,0 +1,6 @@
+Model,MAE,RMSE,MAPE,Mean bias,Mean prediction,Minimum weekly error,Maximum weekly error,Standard deviation of weekly errors,Underpriced weeks,Overpriced weeks
+Naive,32.5317,32.5566,8.2009,-32.5317,364.1317,30.79,34.05,1.3965,6,0
+Raw SARIMAX,26.6783,26.9032,6.7261,-26.6783,369.985,19.8,30.94,3.8026,6,0
+Calibrated SARIMAX,14.7683,15.1708,3.7235,-14.7683,381.895,7.89,19.03,3.8026,6,0
+ML,9.23,9.344,2.3265,-9.23,387.4333,6.66,10.92,1.5944,6,0
+Weekly SARIMAX diagnostic,8.9917,9.0534,2.2662,-8.9917,387.6717,7.54,11.03,1.1564,6,0

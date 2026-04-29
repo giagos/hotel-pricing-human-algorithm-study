@@ -1,0 +1,7 @@
+model,model_type,week_code,predicted_price,actual_2026_price,signed_error,absolute_error,pct_error
+sarimax_tuned_backtest_2025,sarimax_classical_time_series,w7,387.5,398.53,-11.03,11.03,2.77
+sarimax_tuned_backtest_2025,sarimax_classical_time_series,w8,387.85,397.12,-9.27,9.27,2.33
+sarimax_tuned_backtest_2025,sarimax_classical_time_series,w9,387.79,395.33,-7.54,7.54,1.91
+sarimax_tuned_backtest_2025,sarimax_classical_time_series,w10,387.54,396.35,-8.81,8.81,2.22
+sarimax_tuned_backtest_2025,sarimax_classical_time_series,w11,387.5,396.35,-8.85,8.85,2.23
+sarimax_tuned_backtest_2025,sarimax_classical_time_series,w12,387.85,396.3,-8.45,8.45,2.13

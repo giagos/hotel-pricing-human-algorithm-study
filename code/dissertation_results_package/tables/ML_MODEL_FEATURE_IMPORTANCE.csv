@@ -1,0 +1,35 @@
+Feature name,Importance,Feature type
+weekday_cos,2.7152,calendar
+weekday_sin,0.1314,calendar
+previous_year_booking_mean_discount,0.032,booking-derived
+previous_year_booking_agency_share,0.0265,booking-derived
+day_of_season,0.019,season-position
+previous_year_booking_mean_booking_public_rate,0.0106,booking-derived
+previous_year_booking_records,0.0079,booking-derived
+previous_year_booking_stayed_records,0.0066,booking-derived
+previous_year_booking_mean_guest_age,0.0062,booking-derived
+previous_year_booking_promo_share,0.0027,booking-derived
+source_period_number,0.0009,season-position
+previous_year_booking_lost_records,0.0008,booking-derived
+peak_window,0.0006,season-position
+month_cos,0.0,calendar
+year_index,0.0,calendar
+previous_year_booking_mean_commission,-0.0008,booking-derived
+previous_year_booking_mean_guests,-0.0012,booking-derived
+month_sin,-0.003,calendar
+previous_year_booking_germany_share,-0.0042,booking-derived
+previous_year_booking_direct_share,-0.0074,booking-derived
+previous_year_occupancy_pct,-0.0139,occupancy-derived
+previous_year_demand_index,-0.0162,occupancy-derived
+previous_year_booking_mean_los,-0.0182,booking-derived
+previous_year_booking_long_lead_share,-0.0183,booking-derived
+previous_year_public_rate,-0.0213,lagged price
+previous_year_booking_total_revenue,-0.0241,booking-derived
+previous_year_booking_room_revenue,-0.0262,booking-derived
+day_cos,-0.03,calendar
+previous_year_average_booked_adr,-0.0322,lagged price
+previous_year_total_revenue,-0.0324,other
+previous_year_booking_mean_booked_adr,-0.0335,booking-derived
+previous_year_booking_median_lead_time,-0.0425,booking-derived
+previous_year_booking_mean_lead_time,-0.046,booking-derived
+day_sin,-0.0675,calendar

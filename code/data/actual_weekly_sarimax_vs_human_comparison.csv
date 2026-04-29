@@ -1,0 +1,5 @@
+method_or_group,category,participants,mae,rmse,mape_pct,mean_bias,mean_prediction,rank_by_mae
+Weekly SARIMAX diagnostic model,diagnostic_model,,8.9917,9.0534,2.2662,-8.9917,387.6717,1
+Group B human mean participant,human_group,30,12.3703,14.1348,3.1179,10.8954,407.5587,2
+Naive benchmark: 2025 same-week prices,actual_model,,32.5317,32.5566,8.2017,-32.5317,364.1317,3
+Group A human mean participant,human_group,31,38.5408,42.0276,9.7142,-37.5315,359.1318,4

@@ -1,0 +1,6 @@
+Rank,Method/group,Category: model or human,MAE,RMSE,MAPE,Mean bias,Mean prediction,Underpriced weeks,Overpriced weeks,Weeks within EUR 5,Weeks within EUR 10,Weeks within EUR 15,Improvement versus naive %
+1,Booking-informed ML uplift model,model,9.23,9.344,2.3265,-9.23,387.4333,6,0,0,4,6,71.6277
+2,Group B human mean participant,human,12.3703,14.1348,3.1179,10.8954,407.5587,0,6,0,2,6,61.9746
+3,Calibrated strict daily SARIMAX model,model,14.7683,15.1708,3.7235,-14.7683,381.895,6,0,0,1,2,54.6034
+4,Naive benchmark,model,32.5317,32.5566,8.2017,-32.5317,364.1317,6,0,0,0,0,0.0
+5,Group A human mean participant,human,38.5408,42.0276,9.7142,-37.5315,359.1318,6,0,0,0,0,-18.4715

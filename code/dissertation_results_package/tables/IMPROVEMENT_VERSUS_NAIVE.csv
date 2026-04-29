@@ -1,0 +1,5 @@
+Method/group,MAE,Naive MAE,Absolute MAE reduction,Percentage improvement versus naive,Interpretation
+Booking-informed ML uplift model,9.23,32.5317,23.3017,71.6277,Booking-informed ML uplift model substantially improves on the naive benchmark.
+Group B human mean participant,12.3703,32.5317,20.1614,61.9746,Group B human mean participant substantially improves on the naive benchmark.
+Calibrated strict daily SARIMAX model,14.7683,32.5317,17.7634,54.6034,Calibrated strict daily SARIMAX model substantially improves on the naive benchmark.
+Group A human mean participant,38.5408,32.5317,-6.0091,-18.4715,Group A human mean participant performs worse than the naive benchmark.

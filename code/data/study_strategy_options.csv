@@ -1,0 +1,11 @@
+strategy,description
+Last-year anchor,Anchored mainly on the previous year's same high-season weeks.
+Average of prior seasons,Averaged or visually smoothed the 2023-2025 price history.
+Conservative price increase,Applied a cautious uplift to prior prices to avoid overpricing.
+Visual pattern judgement,Used visual trend and seasonal shape rather than a formal model.
+Risk-averse underpricing,Preferred lower prices to protect occupancy.
+Trend extrapolation with added context,Used the historical price trend plus the additional context given to group B.
+Occupancy-led peak uplift,Increased prices because peak weeks were expected to run close to full occupancy.
+Revenue-manager judgement,"Combined trend, demand, and commercial judgement."
+Benchmark plus market adjustment,Started from the prior-season hotel-price benchmark and added a market uplift.
+Demand-pressure adjustment,Adjusted prices upward where demand pressure and low availability were strongest.

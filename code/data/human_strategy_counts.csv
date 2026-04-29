@@ -1,0 +1,11 @@
+group,strategy,participants
+A,Average of prior seasons,10
+A,Conservative price increase,6
+A,Last-year anchor,8
+A,Risk-averse underpricing,4
+A,Visual pattern judgement,3
+B,Benchmark plus market adjustment,5
+B,Demand-pressure adjustment,4
+B,Occupancy-led peak uplift,7
+B,Revenue-manager judgement,4
+B,Trend extrapolation with added context,10

@@ -1,0 +1,331 @@
+SOFTWARE, TOOLS, LIBRARIES, LANGUAGES, AND METHODS INVENTORY
+Hotel Pricing Decision Study
+Date prepared: 2026-04-27
+
+Purpose of this document
+
+This plain-text inventory lists the software tools, programming languages, computational libraries, statistical methods, forecasting methods, machine-learning methods, visualisation tools, and AI assistance used in the current dissertation analysis workflow. It deliberately does not list each individual data file or output file. Its purpose is to support an academic methodology appendix, reproducibility statement, software acknowledgement, and AI-use disclosure.
+
+Version note
+
+The package versions below were checked from the active Python interpreter used for the analysis: F:\Python\python.exe. The operating system was Microsoft Windows 10, reported by Python as Windows-10-10.0.19045-SP0.
+
+1. COMPUTING PLATFORM AND EXECUTION ENVIRONMENT
+
+1.1 Microsoft Windows 10
+Used as the operating system for the analysis environment, file management, notebook execution, and command-line operations.
+
+1.2 Python 3.12.8
+Primary programming language and computational engine used for data preparation, exploratory analysis, statistical testing, forecasting, machine learning, visualisation, table generation, and reproducibility scripts.
+
+1.3 Anaconda Python distribution
+The active Python environment was reported as an Anaconda build of Python 3.12.8. This provided the scientific-computing environment used for the project.
+
+1.4 F:\Python\python.exe
+The active Python executable used to run analysis scripts and check package versions.
+
+1.5 Jupyter Notebook
+Used as the main interactive analysis format for combining code, markdown explanation, outputs, model interpretation, tables, and figures.
+
+1.6 IPython kernel
+Used to execute Python code cells within the Jupyter notebook environment.
+
+1.7 Visual Studio Code
+Used as the integrated development environment for editing notebooks, markdown documents, Python scripts, CSV outputs, and project documentation.
+
+1.8 Windows PowerShell
+Used as the command-line shell for running Python scripts, checking package installation status, inspecting outputs, and managing the local analysis workflow.
+
+1.9 Python package manager / pip
+Used to inspect installed packages and confirm dependency availability in the active Python interpreter.
+
+2. AI-ASSISTED DEVELOPMENT TOOL
+
+2.1 GitHub Copilot Chat
+Used as an AI-assisted programming and project-organisation tool inside Visual Studio Code. It supported code generation, notebook restructuring, table generation, figure generation, documentation drafting, package organisation, and workflow checking.
+
+Academic disclosure wording:
+GitHub Copilot Chat was used as an AI-assisted programming aid within Visual Studio Code to help structure the Python analysis workflow, generate reproducible scripts, organise result tables and figures, and draft documentation. Analytical outputs were generated from project data using Python libraries and were checked against the produced data outputs. The researcher remains responsible for methodological decisions, interpretation, verification, and final written claims.
+
+3. PROGRAMMING LANGUAGES, MARKUP LANGUAGES, AND DATA FORMATS
+
+3.1 Python
+Used for all core computational work: data loading, cleaning, validation, exploratory analysis, statistical testing, forecasting, machine learning, visualisation, and automated results-package generation.
+
+3.2 Markdown
+Used for narrative documentation, methodology notes, reorganisation notes, analysis reports, README-style documentation, and academic explanatory text.
+
+3.3 Jupyter Notebook JSON format
+Used as the storage format for the interactive notebook containing code cells, markdown cells, outputs, plots, and metadata.
+
+3.4 CSV format
+Used as the main tabular input and output format for datasets, model predictions, summary tables, validation tables, and generated result tables.
+
+3.5 XLSX / Excel workbook format
+Used for spreadsheet-compatible output and workbook delivery of generated tables.
+
+3.6 PNG image format
+Used for confirmed static figure outputs.
+
+3.7 HTML format
+Used as the intended format for interactive Plotly visualisations in the enhanced-figure workflow.
+
+3.8 Windows PowerShell scripting language
+Used for local terminal execution, environment checks, command-line package inspection, and script launching.
+
+4. PYTHON STANDARD-LIBRARY MODULES USED
+
+4.1 __future__.annotations
+Used in Python scripts to support modern type annotation behaviour.
+
+4.2 pathlib
+Used for filesystem path handling in a clearer and more reproducible way than manual string paths.
+
+4.3 warnings
+Used to manage expected warnings during analysis and modelling.
+
+4.4 math
+Used for mathematical operations such as square-root calculations in RMSE computation.
+
+4.5 random
+Used in the generation/provenance workflow for sampling and reproducible random behaviour.
+
+4.6 shutil
+Imported in the results-generation script for file-management support.
+
+5. THIRD-PARTY PYTHON LIBRARIES USED
+
+5.1 pandas 2.3.3
+Used for tabular data analysis. Main uses included CSV loading, dataframe manipulation, filtering, merging, grouping, aggregation, reshaping, validation checks, summary tables, export to CSV, and export to Excel-compatible formats.
+
+5.2 NumPy 1.26.4
+Used for numerical computation, vectorised calculations, arrays, trigonometric seasonal features, random number generation, numerical summaries, and linear algebra operations.
+
+5.3 SciPy 1.16.3
+Used for formal statistical testing and correlation analysis. Specific use included Pearson correlation, Spearman rank correlation, independent-samples t-tests, Mann-Whitney U tests, and t-distribution p-value calculations.
+
+5.4 Matplotlib 3.10.8
+Used as the base plotting library for static figure generation and PNG export.
+
+5.5 Seaborn 0.13.2
+Used for statistical visualisation built on Matplotlib, including line charts, bar charts, heatmaps, boxplots, scatterplots, regression-style plots, and distribution displays.
+
+5.6 statsmodels 0.14.2
+Used for classical time-series modelling through SARIMAX models.
+
+5.7 scikit-learn 1.8.0
+Used for machine-learning modelling, model comparison, candidate estimators, pipelines, feature scaling, model cloning, random forest regression, gradient boosting regression, histogram gradient boosting regression, ridge regression, and permutation feature importance.
+
+5.8 Plotly 5.24.1
+Used to create an enhanced figure-generation script for more polished and potentially interactive visualisations. Plotly was available in the active interpreter, but static PNG export from Plotly was not completed because the required Kaleido exporter was not installed in that same interpreter.
+
+5.9 openpyxl 3.1.5
+Used indirectly through pandas to support Excel workbook writing.
+
+5.10 Jupyter 1.0.0
+Used as part of the notebook computing ecosystem.
+
+5.11 ipykernel 6.28.0
+Used to execute Python code inside the Jupyter notebook.
+
+5.12 notebook 7.2.2
+Used as part of the Jupyter notebook environment.
+
+5.13 Kaleido
+Not installed in the active F:\Python\python.exe interpreter at the time of checking. Kaleido is relevant because Plotly requires it for static image export, but it should not be credited as a confirmed final-output tool unless installed and successfully used later.
+
+6. SPECIFIC PYTHON APIs, CLASSES, AND FUNCTIONS USED
+
+6.1 pandas tools
+read_csv, DataFrame, Series, groupby, agg, merge, pivot, melt, query, loc, iloc, isna, duplicated, to_csv, ExcelWriter, date parsing, sorting, filtering, and reshaping operations.
+
+6.2 NumPy tools
+array operations, sin, cos, pi, square, sqrt-style numerical workflows, percentile, random default_rng, linear algebra through linalg, and vectorised mathematical calculations.
+
+6.3 SciPy statistical tools
+scipy.stats.pearsonr, scipy.stats.spearmanr, scipy.stats.ttest_ind, scipy.stats.mannwhitneyu, and scipy.stats.t for p-value calculations.
+
+6.4 statsmodels tools
+statsmodels.tsa.statespace.sarimax.SARIMAX for SARIMAX modelling and statsmodels.tools.sm_exceptions.ConvergenceWarning for warning handling.
+
+6.5 scikit-learn tools
+RandomForestRegressor, GradientBoostingRegressor, HistGradientBoostingRegressor, Ridge, Pipeline, StandardScaler, clone, and permutation_importance.
+
+6.6 Matplotlib tools
+matplotlib itself, matplotlib.pyplot, figure creation, axes control, labels, legends, layout management, and static image saving.
+
+6.7 Seaborn tools
+lineplot, barplot, heatmap, boxplot, stripplot, scatterplot, regplot, and theme configuration.
+
+6.8 Plotly tools
+plotly.express and plotly.graph_objects were used in the enhanced figure-generation script. The script was prepared for polished interactive and static visualisation, although static Plotly export requires Kaleido.
+
+7. STATISTICAL METHODS USED
+
+7.1 Descriptive statistics
+Counts, means, medians, standard deviations, minimums, maximums, quartiles, percentiles, missing-value counts, and summary tables.
+
+7.2 Data validation statistics
+Capacity checks, active-month checks, duplicate room-night checks, invalid-record checks, missing-modelling-variable checks, and missing-target-price checks.
+
+7.3 Correlation analysis
+Pearson correlation and Spearman rank correlation were used to examine associations between human participant context scores and performance outcomes.
+
+7.4 Independent-samples t-test
+Used to test differences between Group A and Group B participant outcomes.
+
+7.5 Mann-Whitney U test
+Used as a non-parametric comparison between Group A and Group B.
+
+7.6 Cohen's d
+Used as a standardised effect-size measure for group differences.
+
+7.7 Cliff's delta
+Used as a non-parametric effect-size measure for group dominance.
+
+7.8 Bootstrap confidence intervals
+Used to estimate 95% confidence intervals for mean differences.
+
+7.9 Ordinary least squares regression
+Used for a simple explanatory model of participant MAE using group, familiarity score, comfort score, and an optional interaction term.
+
+7.10 Forecast error metrics
+Mean absolute error, root mean squared error, mean absolute percentage error, mean signed bias, underpriced-week counts, overpriced-week counts, and threshold accuracy counts.
+
+8. FORECASTING AND MACHINE-LEARNING METHODS USED
+
+8.1 Naive same-week benchmark
+A simple baseline forecast using the previous year's same-week prices.
+
+8.2 Weekly SARIMAX diagnostic model
+A diagnostic classical time-series model using weekly high-season prices. It was treated as diagnostic because the available weekly training sample is small.
+
+8.3 Raw strict daily SARIMAX model
+A daily SARIMAX model using calendar and seasonal variables while excluding direct future price-signal features.
+
+8.4 Calibrated strict daily SARIMAX model
+The main classical benchmark model. It used strict daily SARIMAX forecasts plus a conservative historical uplift calibration.
+
+8.5 Booking-informed machine-learning uplift model
+The main machine-learning model. It used Random Forest regression to predict daily year-over-year public-rate uplift from calendar variables, seasonal position, lagged hotel signals, and previous-year booking-derived features.
+
+8.6 Machine-learning model without booking-derived features
+A sensitivity model used to compare the booking-informed machine-learning model against a model using calendar, seasonal, and lagged hotel signals but excluding booking-derived features.
+
+8.7 Candidate machine-learning estimators
+Random Forest regression, Gradient Boosting regression, Histogram Gradient Boosting regression, and Ridge regression were used as candidate model families during machine-learning comparison and tuning.
+
+8.8 Permutation feature importance
+Used to interpret the machine-learning model by estimating the importance of individual features.
+
+9. VISUALISATION METHODS USED
+
+9.1 Static statistical plots
+Confirmed final figure outputs were generated as static PNG files using Matplotlib and Seaborn.
+
+9.2 Line charts
+Used for monthly occupancy, monthly rates, weekly rates, weekly occupancy, target prices, and model predictions.
+
+9.3 Bar charts
+Used for ranking, bias, improvement over naive benchmark, SARIMAX comparison, feature-group importance, and approximate revenue implication.
+
+9.4 Heatmaps
+Used for absolute error comparison across methods and target weeks.
+
+9.5 Boxplots with individual points
+Used for participant-level MAE and bias distributions by group.
+
+9.6 Scatterplots with trend lines
+Used for familiarity and comfort scores versus participant error.
+
+9.7 Interactive/enhanced Plotly figures
+A Plotly-based enhanced figure script was prepared. Plotly can support interactive HTML figures and polished layouts. However, confirmed static image export was not completed because Kaleido was not installed in the active interpreter.
+
+10. OUTPUT AND REPORTING TOOLS
+
+10.1 CSV table output
+Used for reproducible tabular results that can be opened in Excel, imported into statistical software, or inserted into dissertation appendices.
+
+10.2 Excel workbook output
+Used to combine generated tables into a single spreadsheet-compatible workbook.
+
+10.3 PNG figure output
+Used for dissertation-ready static figures.
+
+10.4 Markdown documentation
+Used for academic notes, assistant reports, README files, and methodology support documents.
+
+10.5 Plain-text documentation
+Used for this simplified academic inventory of tools and software.
+
+11. AI USE AND CREDITING STATEMENT
+
+Recommended wording for the dissertation methodology or acknowledgements section:
+
+GitHub Copilot Chat was used as an AI-assisted programming tool within Visual Studio Code to support code drafting, workflow organisation, table-generation scripting, figure-generation scripting, and documentation drafting. The analysis was executed in Python using established scientific-computing libraries. The researcher reviewed the generated outputs and remains responsible for the final methodology, interpretation, verification, and written conclusions.
+
+12. SOFTWARE CITATION WORDING
+
+Recommended concise wording:
+
+The analysis was conducted in Python 3.12.8 on Microsoft Windows 10. Data manipulation was performed with pandas 2.3.3 and NumPy 1.26.4. Statistical testing used SciPy 1.16.3. Time-series modelling used statsmodels 0.14.2. Machine-learning modelling used scikit-learn 1.8.0. Visualisations were produced using Matplotlib 3.10.8 and Seaborn 0.13.2. Excel-compatible outputs were written using openpyxl 3.1.5 through pandas. Jupyter Notebook, IPython kernel, Visual Studio Code, Windows PowerShell, and GitHub Copilot Chat supported the computational workflow.
+
+13. RECOMMENDED BIBLIOGRAPHIC REFERENCES
+
+Python:
+Van Rossum, G. and Drake, F. L. Python language reference / Python Software Foundation documentation.
+
+pandas:
+McKinney, W. (2010). Data Structures for Statistical Computing in Python. Proceedings of the 9th Python in Science Conference.
+
+NumPy:
+Harris, C. R. et al. (2020). Array programming with NumPy. Nature, 585, 357-362.
+
+SciPy:
+Virtanen, P. et al. (2020). SciPy 1.0: fundamental algorithms for scientific computing in Python. Nature Methods, 17, 261-272.
+
+Matplotlib:
+Hunter, J. D. (2007). Matplotlib: A 2D Graphics Environment. Computing in Science & Engineering, 9(3), 90-95.
+
+Seaborn:
+Waskom, M. L. (2021). seaborn: statistical data visualization. Journal of Open Source Software, 6(60), 3021.
+
+scikit-learn:
+Pedregosa, F. et al. (2011). Scikit-learn: Machine Learning in Python. Journal of Machine Learning Research, 12, 2825-2830.
+
+statsmodels:
+Seabold, S. and Perktold, J. (2010). statsmodels: Econometric and statistical modeling with Python. Proceedings of the 9th Python in Science Conference.
+
+Jupyter:
+Kluyver, T. et al. (2016). Jupyter Notebooks: a publishing format for reproducible computational workflows.
+
+Plotly:
+Plotly Technologies Inc. Plotly Python documentation / Collaborative data science documentation.
+
+Random forest:
+Breiman, L. (2001). Random Forests. Machine Learning, 45, 5-32.
+
+SARIMAX / ARIMA modelling:
+Box, G. E. P., Jenkins, G. M., Reinsel, G. C. and Ljung, G. M. Time Series Analysis: Forecasting and Control.
+
+Mann-Whitney U test:
+Mann, H. B. and Whitney, D. R. (1947). On a Test of Whether one of Two Random Variables is Stochastically Larger than the Other. Annals of Mathematical Statistics.
+
+Cohen's d:
+Cohen, J. (1988). Statistical Power Analysis for the Behavioral Sciences.
+
+Cliff's delta:
+Cliff, N. (1993). Dominance statistics: Ordinal analyses to answer ordinal questions. Psychological Bulletin.
+
+Bootstrap confidence intervals:
+Efron, B. and Tibshirani, R. J. (1993). An Introduction to the Bootstrap.
+
+Visual Studio Code:
+Microsoft Visual Studio Code documentation.
+
+GitHub Copilot:
+GitHub Copilot documentation and institutional AI-assistance disclosure guidance.
+
+14. REPRODUCIBILITY NOTE
+
+The confirmed analytical workflow used Python 3.12.8 through F:\Python\python.exe. The confirmed static table and figure package was produced with pandas, NumPy, SciPy, statsmodels, scikit-learn, Matplotlib, Seaborn, Jupyter, and openpyxl. Plotly was available and scripted for enhanced visualisation, but static Plotly image export was not confirmed because Kaleido was not installed in the active interpreter.

@@ -1,0 +1,7 @@
+model,model_type,week_code,predicted_price,actual_2026_price,signed_error,absolute_error,pct_error,raw_strict_prediction,historical_uplift_calibration
+sarimax_daily_strict_calendar_calibrated,sarimax_daily_calendar_time_series_calibrated,w7,382.27,398.53,-16.26,16.26,4.08,370.36,11.91
+sarimax_daily_strict_calendar_calibrated,sarimax_daily_calendar_time_series_calibrated,w8,389.23,397.12,-7.89,7.89,1.99,377.32,11.91
+sarimax_daily_strict_calendar_calibrated,sarimax_daily_calendar_time_series_calibrated,w9,379.01,395.33,-16.32,16.32,4.13,367.1,11.91
+sarimax_daily_strict_calendar_calibrated,sarimax_daily_calendar_time_series_calibrated,w10,377.32,396.35,-19.03,19.03,4.8,365.41,11.91
+sarimax_daily_strict_calendar_calibrated,sarimax_daily_calendar_time_series_calibrated,w11,380.77,396.35,-15.58,15.58,3.93,368.86,11.91
+sarimax_daily_strict_calendar_calibrated,sarimax_daily_calendar_time_series_calibrated,w12,382.77,396.3,-13.53,13.53,3.41,370.86,11.91

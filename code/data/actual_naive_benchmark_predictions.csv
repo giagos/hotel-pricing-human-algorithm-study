@@ -1,0 +1,7 @@
+model,model_type,week_code,training_source_year,target_year,predicted_price,actual_2026_price,signed_error,absolute_error,pct_error
+naive_2025_same_week,naive_benchmark,w7,2025,2026,364.48,398.53,-34.05,34.05,8.54
+naive_2025_same_week,naive_benchmark,w8,2025,2026,363.81,397.12,-33.31,33.31,8.39
+naive_2025_same_week,naive_benchmark,w9,2025,2026,362.93,395.33,-32.4,32.4,8.2
+naive_2025_same_week,naive_benchmark,w10,2025,2026,365.56,396.35,-30.79,30.79,7.77
+naive_2025_same_week,naive_benchmark,w11,2025,2026,362.67,396.35,-33.68,33.68,8.5
+naive_2025_same_week,naive_benchmark,w12,2025,2026,365.34,396.3,-30.96,30.96,7.81

@@ -1,0 +1,10 @@
+Metric,Value
+maximum occupied rooms,120
+hotel capacity,120
+occupied rooms ever exceed capacity,False
+number of duplicate room-night bookings,0
+active months,"5, 6, 7, 8, 9, 10"
+number of invalid adults-only records,0
+number of missing values in main modelling variables,0
+number of missing target prices,0
+number of excluded rows by production package,0
